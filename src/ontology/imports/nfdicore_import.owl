@@ -11,10 +11,33 @@ Ontology(<https://w3id.org/fncto/imports/nfdicore_import.owl>
 Annotation(<http://purl.org/dc/elements/1.1/source> <https://nfdi.fiz-karlsruhe.de/ontology/3.0.5>)
 Annotation(owl:versionInfo "2026-12-02")
 
+Declaration(Class(<https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000027>))
+Declaration(DataProperty(<https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001008>))
 Declaration(AnnotationProperty(<http://purl.org/dc/elements/1.1/source>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/description>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/license>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/title>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#definition>))
+
+############################
+#   Data Properties
+############################
+
+# Data Property: <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001008> (has url)
+
+AnnotationAssertion(rdfs:label <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001008> "has url"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0001008> "A relation between an information content entity and its specific url."@en)
+
+
+
+############################
+#   Classes
+############################
+
+# Class: <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000027> (file data item)
+
+AnnotationAssertion(rdfs:label <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000027> "file data item"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000027> "A file data item is a data item that represents a file stored on a hard drive. It might also include essential attributes like its name, location, download URL, size, type, and timestamps for creation, modification, and access. It might also capture permissions and ownership details to control how the file can be accessed or modified."@en)
 
 
 )

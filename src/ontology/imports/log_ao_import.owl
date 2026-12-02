@@ -902,7 +902,7 @@ AnnotationAssertion(rdfs:label org:linkedTo "relié à"@fr)
 ObjectPropertyDomain(org:linkedTo org:Organization)
 ObjectPropertyRange(org:linkedTo org:Organization)
 
-# Object Property: org:member (membro)
+# Object Property: org:member (es condición de miembro sobre agente)
 
 AnnotationAssertion(rdfs:label org:member "es condición de miembro sobre agente"@es)
 AnnotationAssertion(rdfs:label org:member "member"@en)
