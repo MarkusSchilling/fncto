@@ -1,0 +1,18 @@
+site_name: Full-Notch Creep Test Ontology (FNCTO)
+site_url: https://MarkusSchilling.github.io/fncto/docs/
+theme: readthedocs
+#theme: mkdocs
+#theme: material
+
+nav:
+- Welcome: index.md
+- Introduction: intro.md
+- Versions: versions.md
+- Cite: cite.md
+- Contributing: contributing.md
+- Publications: publications.md
+- References: references.md
+- Acknowledgements: acknowledgements.md
+
+plugins:
+- d2

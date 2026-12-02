@@ -1,0 +1,118 @@
+name: MAKE
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+
+
+    container: obolibrary/odkfull:v1.6
+
+    env:
+      ODKFULL_TAG: "v1.6"
+      ONT_DIR: "src/ontology"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Decide whether odk.py update is needed
+        id: odkcheck
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          # 1) Check: was src/ontology/*-odk.y{a,}ml changed?
+          BEFORE="${{ github.event.before }}"
+          AFTER="${{ github.sha }}"
+
+          # If "before" is void/0 for some events, conservatively "update needed"
+          NEED=false
+          if [[ -z "${BEFORE}" || "${BEFORE}" =~ ^0+$ ]]; then
+            NEED=true
+          else
+            CHANGED="$(git diff --name-only "${BEFORE}" "${AFTER}" || true)"
+            echo "Changed files:"
+            echo "${CHANGED}"
+
+            if echo "${CHANGED}" | grep -E '^src/ontology/.*-odk\.ya?ml$' >/dev/null 2>&1; then
+              NEED=true
+            fi
+          fi
+
+          # 2) Check: ODK-Version changed?
+          TAG_FILE="${{ env.ONT_DIR }}/.odkfull_tag"
+          if [[ ! -f "${TAG_FILE}" ]]; then
+            NEED=true
+          else
+            OLD_TAG="$(cat "${TAG_FILE}" || true)"
+            if [[ "${OLD_TAG}" != "${{ env.ODKFULL_TAG }}" ]]; then
+              NEED=true
+            fi
+          fi
+
+          echo "need=${NEED}" >> "${GITHUB_OUTPUT}"
+          echo "ODK update needed? ${NEED}"
+
+      - name: ODK update (only when needed)
+        if: steps.odkcheck.outputs.need == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "${{ env.ONT_DIR }}"
+
+          # ODK update guides recommend running 'update_repo/update' twice in some cases
+          # (The first run may display “Updater updated itself”; the second run then applies the actual changes)
+          # (https://oboacademy.github.io/obook/howto/odk-update/)
+
+          odk.py update
+          odk.py update
+
+          echo "${{ env.ODKFULL_TAG }}" > .odkfull_tag
+
+      - name: Refresh imports + build artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "${{ env.ONT_DIR }}"
+          make refresh-imports fncto.ttl
+          make fncto-full.ttl fncto-base.ttl fncto-simple.ttl fncto.ttl
+
+      - name: Copy distributed ontology files to repository root
+        shell: bash
+        run: |
+          cp src/ontology/fncto-full.owl fncto.owl
+          cp src/ontology/fncto-full.ttl fncto.ttl
+
+      - name: Commit ontology build outputs (src/ontology only)
+        uses: EndBug/add-and-commit@v9
+        with:
+          message: "ODK build: refresh imports + artifacts"
+          default_author: github_actions
+
+          add: >-
+            src/ontology/Makefile
+            src/ontology/*.Makefile
+            src/ontology/*-odk.y*ml
+            src/ontology/catalog-v001.xml
+            src/ontology/.odkfull_tag
+            src/ontology/imports/**
+            src/ontology/mirror/**
+            src/ontology/*.owl
+            src/ontology/*.ttl
+            src/ontology/*.obo
+            src/ontology/*.json
+            fncto.owl
+            fncto.ttl
+          cwd: "."
