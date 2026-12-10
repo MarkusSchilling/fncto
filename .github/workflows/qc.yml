@@ -42,7 +42,7 @@ jobs:
           python -m venv /tmp/odk-core-venv
 
           /tmp/odk-core-venv/bin/python -m pip install \
-            --no-cache-dir odk-core==0.1.3
+            --no-cache-dir 'odk-core[workflows]==0.1.3'
 
           echo "/tmp/odk-core-venv/bin" >> "$GITHUB_PATH"
 
