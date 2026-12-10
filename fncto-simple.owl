@@ -1,0 +1,840 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://w3id.org/fncto/fncto-simple.owl#"
+     xml:base="https://w3id.org/fncto/fncto-simple.owl"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:terms="http://purl.org/dc/terms/">
+    <owl:Ontology rdf:about="https://w3id.org/fncto/fncto-simple.owl">
+        <owl:versionIRI rdf:resource="https://w3id.org/fncto/3.0.0/fncto-simple.owl"/>
+        <terms:creator rdf:resource="https://orcid.org/0000-0002-7094-5371"/>
+        <terms:description xml:lang="de">Die Full-Notch Creep Test Ontology (FNCTO) ist eine Anwendungsontologie zur Beschreibung von Full-Notch-Creep-Versuchen an Polymeren einschließlich Prüfkörpern, Kerben, Belastungs- und Umgebungsbedingungen, Geräten, Messungen, Bruchverhalten, Bewertungskriterien und Ergebnissen. Sie unterstützt die semantische Zuordnung von Anlagenexporten, Labormetadaten und Auswertungsdaten zu interoperablen, nachvollziehbaren Wissensgraphen. FNCTO spezialisiert Konzepte aus PMDco 3.0.0 und verwendet geeignete Ressourcen aus LOG 1.0.2 und NFDIcore.</terms:description>
+        <terms:description xml:lang="en">The Full-Notch Creep Test Ontology (FNCTO) is an application ontology for representing polymer full-notch creep test experiments, including test specimens, notches, loading and environmental conditions, equipment, measurements, fracture behaviour, evaluation criteria and results. It supports semantic mapping of instrument exports, laboratory metadata and evaluation data into interoperable, traceable knowledge graphs. FNCTO specializes concepts from PMDco 3.0.0 and reuses relevant resources from LOG 1.0.2 and NFDIcore.</terms:description>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+        <terms:title xml:lang="en">Full-Notch Creep Test Ontology</terms:title>
+        <owl:versionInfo>3.0.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000112 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000112"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000116 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000116"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000119 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000119"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/isReplacedBy -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/isReplacedBy"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
+        <rdfs:label>dcterms:license</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OBI_0000293 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/OBI_0000293">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
+        <obo:IAO_0000112 xml:lang="en">see is_input_of example_of_usage</obo:IAO_0000112>
+        <obo:IAO_0000115>The inverse property of is specified input of</obo:IAO_0000115>
+        <obo:IAO_0000116>8/17/09: specified inputs of one process are not necessarily specified inputs of a larger process that it is part of. This is in contrast to how &apos;has participant&apos; works.</obo:IAO_0000116>
+        <rdfs:label xml:lang="en">has specified input</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OBI_0000299 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/OBI_0000299">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
+        <obo:IAO_0000115>The inverse property of is specified output of</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">has specified output</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/OBI_0001938 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/OBI_0001938">
+        <obo:IAO_0000115 xml:lang="en">A relation between an information content entity and a value specification that specifies its value.</obo:IAO_0000115>
+        <obo:IAO_0000119>OBI</obo:IAO_0000119>
+        <rdfs:label>has value specification</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000057 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000057">
+        <obo:IAO_0000112 xml:lang="en">this blood coagulation has participant this blood clot</obo:IAO_0000112>
+        <obo:IAO_0000112 xml:lang="en">this investigation has participant this investigator</obo:IAO_0000112>
+        <obo:IAO_0000112 xml:lang="en">this process has participant this input material (or this output material)</obo:IAO_0000112>
+        <obo:IAO_0000115 xml:lang="en">a relation between a process and a continuant, in which the continuant is somehow involved in the process</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">Has_participant is a primitive instance-level relation between a process, a continuant, and a time at which the continuant participates in some way in the process. The relation obtains, for example, when this particular process of oxygen exchange across this particular alveolar membrane has_participant this particular sample of hemoglobin at this particular time.</obo:IAO_0000116>
+        <rdfs:label xml:lang="en">has participant</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/RO_0000087 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/RO_0000087">
+        <obo:IAO_0000112 xml:lang="en">this person has role this investigator role (more colloquially: this person has this role of investigator)</obo:IAO_0000112>
+        <obo:IAO_0000115 xml:lang="en">a relation between an independent continuant (the bearer) and a role, in which the role specifically depends on the bearer for its existence</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">A bearer can have many roles, and its roles can exist for different periods of time, but none of its roles can exist when the bearer does not exist. A role need not be realized at all the times that the role exists.</obo:IAO_0000116>
+        <rdfs:label xml:lang="en">has role</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000001 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000001">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000293"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/fncto/FNCTO_0000002"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000299"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/fncto/FNCTO_0000009"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/fncto/FNCTO_0000004"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/fncto/FNCTO_0000012"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A tensile testing process that subjects a circumferentially notched polymer testpiece to sustained tensile loading under specified environmental conditions to investigate its failure behaviour.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Zugprüfprozess, bei dem ein umlaufend gekerbter Polymerprüfkörper unter festgelegten Umgebungsbedingungen einer anhaltenden Zugbelastung ausgesetzt wird, um sein Versagensverhalten zu untersuchen.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Full-Notch-Creep-Versuch</rdfs:label>
+        <rdfs:label xml:lang="en">full-notch creep test</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000002 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000002">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/fncto/FNCTO_0000031"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A tensile testpiece that has circumferential notches and is prepared for use in a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Zugprüfkörper, der umlaufende Kerben aufweist und für die Verwendung in einem Full-Notch-Creep-Versuch vorbereitet ist.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Prüfkörper</rdfs:label>
+        <rdfs:label xml:lang="en">test specimen</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000004 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000004">
+        <obo:IAO_0000115 xml:lang="en">A tensile testing machine that maintains the prescribed tensile load on a notched specimen during a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Zugprüfmaschine, die während eines Full-Notch-Creep-Versuchs die vorgeschriebene Zugbelastung auf einen gekerbten Prüfkörper aufrechterhält.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Prüfmaschine</rdfs:label>
+        <rdfs:label xml:lang="en">testing machine</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000005 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000005">
+        <obo:IAO_0000115 xml:lang="en">A temporal duration that extends from the defined beginning to the defined end of a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine zeitliche Dauer, die sich vom festgelegten Beginn bis zum festgelegten Ende eines Full-Notch-Creep-Versuchs erstreckt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Prüfdauer</rdfs:label>
+        <rdfs:label xml:lang="en">test duration</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000006 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000006">
+        <obo:IAO_0000115 xml:lang="en">A process attribute that characterizes the applied tensile loading of a test specimen in terms of stress calculated using a specified reference cross section area.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Prozessattribut, das die auf einen Prüfkörper wirkende Zugbelastung durch eine unter Verwendung einer festgelegten Referenzquerschnittsfläche berechnete Spannung charakterisiert.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">angelegte Spannung</rdfs:label>
+        <rdfs:label xml:lang="en">applied stress</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000008 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000008">
+        <obo:IAO_0000115 xml:lang="en">A dimensional quality of a test specimen that describes its increase in length under tensile loading.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine dimensionale Qualität eines Prüfkörpers, die dessen Längenzunahme unter Zugbelastung beschreibt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Verlängerung</rdfs:label>
+        <rdfs:label xml:lang="en">elongation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000009 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000009">
+        <obo:IAO_0000115 xml:lang="en">A measurement datum that records a measured or evaluated outcome of a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Messdatum, das ein gemessenes oder ausgewertetes Ergebnis eines Full-Notch-Creep-Versuchs festhält.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Ergebnisdatum</rdfs:label>
+        <rdfs:label xml:lang="en">result datum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000010 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000010">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000009"/>
+        <obo:IAO_0000115 xml:lang="en">A result datum that specifies the elapsed time between the defined start of tensile loading and the failure of a test specimen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Ergebnisdatum, das die verstrichene Zeit zwischen dem festgelegten Beginn der Zugbelastung und dem Versagen eines Prüfkörpers angibt.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Versagenszeit</rdfs:label>
+        <rdfs:label xml:lang="en">time to failure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000011 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000011">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000009"/>
+        <obo:IAO_0000115 xml:lang="en">A result datum that records the classification of the observed failure behaviour of a test specimen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Ergebnisdatum, das die Klassifikation des beobachteten Versagensverhaltens eines Prüfkörpers festhält.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Versagensartdatum</rdfs:label>
+        <rdfs:label xml:lang="en">failure mode datum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000012 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000012">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000087"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/fncto/FNCTO_0000032"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A material entity that constitutes the surrounding medium in contact with a test specimen during a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine materielle Entität, die während eines Full-Notch-Creep-Versuchs das einen Prüfkörper kontaktierende Umgebungsmedium bildet.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Prüfumgebung</rdfs:label>
+        <rdfs:label xml:lang="en">test environment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000013 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000013">
+        <obo:IAO_0000115 xml:lang="en">A solution that contains a surface-active substance and is used as the surrounding medium in a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Lösung, die eine grenzflächenaktive Substanz enthält und als Umgebungsmedium in einem Full-Notch-Creep-Versuch verwendet wird.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Tensidlösung</rdfs:label>
+        <rdfs:label xml:lang="en">surfactant solution</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000014 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000014">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000012"/>
+        <obo:IAO_0000115 xml:lang="en">A test environment that consists predominantly of water and contacts the specimen during testing.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Prüfumgebung, die überwiegend aus Wasser besteht und während der Prüfung mit dem Prüfkörper in Kontakt steht.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Wasser als Prüfmedium</rdfs:label>
+        <rdfs:label xml:lang="en">water test medium</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000015 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000015">
+        <obo:IAO_0000115 xml:lang="en">A temperature quality of the test environment that is specified or monitored during a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Temperaturqualität der Prüfumgebung, die während eines Full-Notch-Creep-Versuchs vorgegeben oder überwacht wird.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Prüftemperatur</rdfs:label>
+        <rdfs:label xml:lang="en">test temperature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000016 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000016">
+        <obo:IAO_0000115 xml:lang="en">A document that describes the conditions, execution and results of one or more full-notch creep tests.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Dokument, das die Bedingungen, Durchführung und Ergebnisse eines oder mehrerer Full-Notch-Creep-Versuche beschreibt.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Prüfbericht</rdfs:label>
+        <rdfs:label xml:lang="en">test report</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000017 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000017">
+        <obo:IAO_0000115 xml:lang="en">A file data item that stores raw or evaluated data associated with a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Datei-Datenelement, das Rohdaten oder ausgewertete Daten eines Full-Notch-Creep-Versuchs speichert.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Datendatei</rdfs:label>
+        <rdfs:label xml:lang="en">data file</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000018 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000018">
+        <obo:IAO_0000115 xml:lang="en">A dimensionless scalar evaluation datum that quantifies the brittleness of a fractured test specimen from fracture-surface roughness, feature heights and relative surface areas.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein dimensionsloses skalares Auswertungsdatum, das die Sprödigkeit eines gebrochenen Prüfkörpers anhand von Bruchflächenrauheit, Merkmalshöhen und relativen Flächenanteilen quantifiziert.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Sprödbruchkriterium</rdfs:label>
+        <rdfs:label xml:lang="en">criterion of brittleness</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000019 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000019">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000011"/>
+        <obo:IAO_0000115 xml:lang="en">A failure mode datum that classifies an observed specimen failure as brittle according to an applied criterion of brittleness.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Versagensartdatum, das ein beobachtetes Prüfkörperversagen anhand eines angewendeten Sprödbruchkriteriums als spröde klassifiziert.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Sprödbruchklassifikation</rdfs:label>
+        <rdfs:label xml:lang="en">brittle failure classification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000020 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000020">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000011"/>
+        <obo:IAO_0000115 xml:lang="en">A failure mode datum that classifies an observed specimen failure as ductile according to the applied fracture-assessment procedure.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Versagensartdatum, das ein beobachtetes Prüfkörperversagen anhand des angewendeten Bruchbewertungsverfahrens als duktil klassifiziert.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Duktilbruchklassifikation</rdfs:label>
+        <rdfs:label xml:lang="en">ductile failure classification</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000021 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000021">
+        <obo:IAO_0000115 xml:lang="en">An area quality that specifies the area of a planar section through a material object.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Flächenqualität, die den Flächeninhalt eines ebenen Schnitts durch ein materielles Objekt angibt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Querschnittsfläche</rdfs:label>
+        <rdfs:label xml:lang="en">cross section area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000022 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000022">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000021"/>
+        <obo:IAO_0000115 xml:lang="en">A cross section area that describes the specimen cross section in its initial state before the relevant notch-related reduction is taken into account.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Querschnittsfläche, die den Prüfkörperquerschnitt im Ausgangszustand beschreibt, bevor die betreffende kerbbedingte Verringerung berücksichtigt wird.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Ausgangsquerschnittsfläche</rdfs:label>
+        <rdfs:label xml:lang="en">initial cross section area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000023 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000023">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000021"/>
+        <obo:IAO_0000115 xml:lang="en">A cross section area that is designated as the reference area for calculating the nominal tensile stress applied to a notched test specimen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Querschnittsfläche, die als Bezugsfläche für die Berechnung der nominellen Zugspannung an einem gekerbten Prüfkörper festgelegt ist.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Referenzquerschnittsfläche</rdfs:label>
+        <rdfs:label xml:lang="en">reference cross section area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000024 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000024">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000021"/>
+        <obo:IAO_0000115 xml:lang="en">A cross section area that describes the complete geometric specimen cross section at the relevant section, including the regions removed or delimited by the notch geometry when reconstructed geometrically.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Querschnittsfläche, die den vollständigen geometrischen Prüfkörperquerschnitt an der betrachteten Stelle beschreibt, einschließlich der bei geometrischer Rekonstruktion berücksichtigten Kerbbereiche.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Gesamtquerschnittsfläche</rdfs:label>
+        <rdfs:label xml:lang="en">total cross section area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000025 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000025">
+        <obo:IAO_0000115 xml:lang="en">A material preparation process that creates the prescribed notches in a test specimen before a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Materialvorbereitungsprozess, der vor einem Full-Notch-Creep-Versuch die vorgeschriebenen Kerben in einem Prüfkörper erzeugt.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Kerbherstellung</rdfs:label>
+        <rdfs:label xml:lang="en">notch preparation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000026 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000026">
+        <obo:IAO_0000115 xml:lang="en">A surface region of a specimen that becomes exposed as a consequence of specimen fracture.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Oberflächenbereich eines Prüfkörpers, der infolge des Prüfkörperbruchs freigelegt wird.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Bruchfläche</rdfs:label>
+        <rdfs:label xml:lang="en">fracture surface</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000027 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000027">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0000299"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/fncto/FNCTO_0000011"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">An evaluation process that examines fracture-surface features to classify the failure behaviour of a tested specimen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Auswertungsprozess, der Merkmale einer Bruchfläche untersucht, um das Versagensverhalten eines geprüften Prüfkörpers zu klassifizieren.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Bruchflächenbewertung</rdfs:label>
+        <rdfs:label xml:lang="en">fracture surface assessment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000028 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000028">
+        <obo:IAO_0000115 xml:lang="en">A length quality that specifies the depth of a notch measured from the original specimen surface toward the interior.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Längenqualität, die die Tiefe einer Kerbe von der ursprünglichen Prüfkörperoberfläche in Richtung des Inneren angibt.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Kerbtiefe</rdfs:label>
+        <rdfs:label xml:lang="en">notch depth</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000029 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000029">
+        <obo:IAO_0000115 xml:lang="en">A process boundary that marks the defined failure of a test specimen under sustained tensile loading.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Prozessgrenze, die das festgelegte Versagen eines Prüfkörpers unter anhaltender Zugbelastung markiert.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Versagensereignis</rdfs:label>
+        <rdfs:label xml:lang="en">failure event</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000030 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000030">
+        <obo:IAO_0000115 xml:lang="en">A role that is borne by a material entity when it serves as an experimental participant in a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Rolle, die eine materielle Entität trägt, wenn sie als experimenteller Beteiligter an einem Full-Notch-Creep-Versuch dient.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Prüfrolle</rdfs:label>
+        <rdfs:label xml:lang="en">testing role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000031 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000031">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000030"/>
+        <obo:IAO_0000115 xml:lang="en">A testing role that is borne by a material object when it serves as the specimen subjected to tensile loading in a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Prüfrolle, die ein materielles Objekt trägt, wenn es im Full-Notch-Creep-Versuch als zugbelasteter Prüfkörper dient.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Prüfkörperrolle</rdfs:label>
+        <rdfs:label xml:lang="en">test specimen role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000032 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000032">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000030"/>
+        <obo:IAO_0000115 xml:lang="en">A testing role that is borne by a material entity when it constitutes the medium contacting a specimen during a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Prüfrolle, die eine materielle Entität trägt, wenn sie das den Prüfkörper während eines Full-Notch-Creep-Versuchs kontaktierende Medium bildet.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Prüfmediumrolle</rdfs:label>
+        <rdfs:label xml:lang="en">test medium role</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000033 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000033">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000049"/>
+        <obo:IAO_0000115 xml:lang="en">A tensile stress that is calculated from the applied force and the measured ligament area of a notched specimen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Zugspannung, die aus der aufgebrachten Kraft und der gemessenen Ligamentfläche eines gekerbten Prüfkörpers berechnet wird.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">actual tensile stress</rdfs:label>
+        <rdfs:label xml:lang="de">tatsächliche Zugspannung</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000034 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000034">
+        <obo:IAO_0000115 xml:lang="en">An identifier that distinguishes a batch of material or specimens produced under a common manufacturing context.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Identifikator, der eine unter gemeinsamen Herstellungsbedingungen produzierte Charge von Material oder Prüfkörpern kennzeichnet.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Chargennummer</rdfs:label>
+        <rdfs:label xml:lang="en">batch number</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000035 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000035">
+        <obo:IAO_0000115 xml:lang="en">A temporal duration during which a specimen or material is exposed to specified conditions before testing.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine zeitliche Dauer, während der ein Prüfkörper oder Material vor der Prüfung festgelegten Bedingungen ausgesetzt ist.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Konditionierungszeit</rdfs:label>
+        <rdfs:label xml:lang="en">conditioning time</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000036 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000036">
+        <obo:IAO_0000115 xml:lang="en">A dimensional quality that specifies the extent of an object or feature measured inward from a reference surface.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine dimensionale Qualität, die die Ausdehnung eines Objekts oder Merkmals von einer Bezugsoberfläche nach innen angibt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Tiefe</rdfs:label>
+        <rdfs:label xml:lang="en">depth</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000037 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000037">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/OBI_0001938"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/fncto/FNCTO_0000055"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115 xml:lang="en">A measuring capability specification that states the maximum measurable extension of an extensometer.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Messfähigkeitsspezifikation, die die maximal messbare Verlängerung eines Extensometers angibt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Extensometerkapazität</rdfs:label>
+        <rdfs:label xml:lang="en">extensometer capacity</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000038 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000038">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000009"/>
+        <obo:IAO_0000115 xml:lang="en">A result datum that records whether complete separation of a test specimen has occurred.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Ergebnisdatum, das festhält, ob eine vollständige Trennung eines Prüfkörpers eingetreten ist.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Versagensstatusdatum</rdfs:label>
+        <rdfs:label xml:lang="en">failure status datum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000039 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000039">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000008"/>
+        <obo:IAO_0000115 xml:lang="en">An elongation that describes the change in specimen length at the defined end of a test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Verlängerung, die die Längenänderung eines Prüfkörpers am festgelegten Prüfende beschreibt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Endverlängerung</rdfs:label>
+        <rdfs:label xml:lang="en">final elongation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000040 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000040">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000009"/>
+        <obo:IAO_0000115 xml:lang="en">An evaluation datum that specifies the stress at which the fracture mode changes between brittle and ductile for a given material and medium combination.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Auswertungsdatum, das die Spannung angibt, bei der die Bruchart für eine bestimmte Kombination aus Material und Medium zwischen spröde und duktil wechselt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Bruchartenübergangspunkt</rdfs:label>
+        <rdfs:label xml:lang="en">fracture type transition point</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000041 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000041">
+        <obo:IAO_0000115 xml:lang="en">A dimensionless ratio that compares the effective lever-arm lengths relevant to force transmission in a testing device.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein dimensionsloses Verhältnis, das die für die Kraftübertragung in einer Prüfvorrichtung maßgeblichen wirksamen Hebelarmlängen vergleicht.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Hebelarmverhältnis</rdfs:label>
+        <rdfs:label xml:lang="en">lever arm ratio</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000042 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000042">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000021"/>
+        <obo:IAO_0000115 xml:lang="en">A cross section area that represents the remaining load-bearing ligament of a notched specimen as determined by measurement.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Querschnittsfläche, die das verbleibende lasttragende Ligament eines gekerbten Prüfkörpers gemäß einer Messung beschreibt.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">gemessene Ligamentfläche</rdfs:label>
+        <rdfs:label xml:lang="en">measured ligament area</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000043 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000043">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000021"/>
+        <obo:IAO_0000115 xml:lang="en">A cross section area that represents the nominal remaining load-bearing section of a specimen after notching.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Querschnittsfläche, die den nominell verbleibenden lasttragenden Querschnitt eines Prüfkörpers nach dem Kerben beschreibt.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">nominal ligament area</rdfs:label>
+        <rdfs:label xml:lang="de">nominelle Ligamentfläche</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000044 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000044">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000049"/>
+        <obo:IAO_0000115 xml:lang="en">A tensile stress that is calculated from the applied force and the nominal ligament area of a notched specimen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Zugspannung, die aus der aufgebrachten Kraft und der nominellen Ligamentfläche eines gekerbten Prüfkörpers berechnet wird.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="en">nominal tensile stress</rdfs:label>
+        <rdfs:label xml:lang="de">nominelle Zugspannung</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000045 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000045">
+        <obo:IAO_0000115 xml:lang="en">A process attribute that characterizes notch preparation by the speed of the cutting tool relative to the specimen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Prozessattribut, das die Kerbherstellung durch die Geschwindigkeit des Schneidwerkzeugs relativ zum Prüfkörper charakterisiert.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Kerbgeschwindigkeit</rdfs:label>
+        <rdfs:label xml:lang="en">notching speed</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000046 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000046">
+        <obo:IAO_0000115 xml:lang="en">A process attribute that characterizes the preliminary loading phase of a test by the tensile force applied before the main loading phase.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Prozessattribut, das die Vorbelastungsphase einer Prüfung durch die vor der Hauptbelastung aufgebrachte Zugkraft charakterisiert.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Vorkraft</rdfs:label>
+        <rdfs:label xml:lang="en">preload</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000047 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000047">
+        <obo:IAO_0000115 xml:lang="en">A temporal duration during which a preload is applied to a specimen before the main test loading begins.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine zeitliche Dauer, während der vor Beginn der eigentlichen Prüfbelastung eine Vorkraft auf einen Prüfkörper wirkt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Vorkraftbelastungszeit</rdfs:label>
+        <rdfs:label xml:lang="en">preload time</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000048 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000048">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000049"/>
+        <obo:IAO_0000115 xml:lang="en">A tensile stress that is selected as the reference for comparing failure times of specimens of a defined material and medium combination.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine Zugspannung, die als Bezug für den Vergleich der Versagenszeiten von Prüfkörpern einer bestimmten Material-Medium-Kombination ausgewählt wird.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Referenzzugspannung</rdfs:label>
+        <rdfs:label xml:lang="en">reference tensile stress</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000049 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000049">
+        <obo:IAO_0000115 xml:lang="en">A mechanical stress quality that describes the tensile force per unit area acting across a section of a loaded specimen.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine mechanische Spannungsqualität, die die auf eine Querschnittsfläche eines belasteten Prüfkörpers bezogene Zugkraft beschreibt.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Zugspannung</rdfs:label>
+        <rdfs:label xml:lang="en">tensile stress</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000050 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000050">
+        <obo:IAO_0000115 xml:lang="en">A container that holds the test medium or specimen during a full-notch creep test.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Behälter, der während eines Full-Notch-Creep-Versuchs das Prüfmedium oder den Prüfkörper aufnimmt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Prüfbehälter</rdfs:label>
+        <rdfs:label xml:lang="en">test container</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000051 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000051">
+        <obo:IAO_0000115 xml:lang="en">A process attribute that characterizes a loading process by the increase in applied tensile force per unit time.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Prozessattribut, das einen Belastungsprozess durch den Anstieg der aufgebrachten Zugkraft je Zeiteinheit charakterisiert.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Prüfkraftanstiegsrate</rdfs:label>
+        <rdfs:label xml:lang="en">test force increase rate</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000052 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000052">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/fncto/FNCTO_0000010"/>
+        <obo:IAO_0000115 xml:lang="en">A result datum that specifies a failure time estimated at the reference tensile stress by interpolation of measured failure times as a function of actual tensile stress.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Ergebnisdatum, das eine bei der Referenzzugspannung durch Interpolation gemessener Versagenszeiten in Abhängigkeit von der tatsächlichen Zugspannung geschätzte Versagenszeit angibt.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Versagenszeit bei Referenzzugspannung</rdfs:label>
+        <rdfs:label xml:lang="en">time to failure at reference tensile stress</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000053 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000053">
+        <obo:IAO_0000115 xml:lang="en">A specimen failure process that produces a fracture surface showing no macroscopically evident permanent deformation in the assessed region.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Prüfkörperversagensprozess, bei dem eine Bruchfläche ohne makroskopisch erkennbare bleibende Verformung im bewerteten Bereich entsteht.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Sprödbruch</rdfs:label>
+        <rdfs:label xml:lang="en">brittle failure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000054 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000054">
+        <obo:IAO_0000115 xml:lang="en">A specimen failure process that produces a fracture surface showing macroscopically evident permanent deformation, such as stretching or necking.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Ein Prüfkörperversagensprozess, bei dem eine Bruchfläche mit makroskopisch erkennbarer bleibender Verformung wie Streckung oder Einschnürung entsteht.</obo:IAO_0000115>
+        <obo:IAO_0000119 xml:lang="en">DIN EN ISO 16770:2019 (terminology and test method context)</obo:IAO_0000119>
+        <rdfs:label xml:lang="de">Duktilbruch</rdfs:label>
+        <rdfs:label xml:lang="en">ductile failure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/fncto/FNCTO_0000055 -->
+
+    <owl:Class rdf:about="https://w3id.org/fncto/FNCTO_0000055">
+        <obo:IAO_0000115 xml:lang="en">A scalar value specification that specifies the maximum measurable extension of an extensometer with a numeric value and a length unit.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="de">Eine skalare Wertspezifikation, die die maximal messbare Verlängerung eines Extensometers durch einen Zahlenwert und eine Längeneinheit festlegt.</obo:IAO_0000115>
+        <rdfs:label xml:lang="de">Extensometerkapazitätswertspezifikation</rdfs:label>
+        <rdfs:label xml:lang="en">extensometer capacity value specification</rdfs:label>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi -->
+

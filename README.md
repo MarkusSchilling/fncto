@@ -106,6 +106,8 @@ FNCTO is developed using the [Ontology Development Kit (ODK)](https://github.com
 
 Ontology development, import generation, quality control, documentation, and release artefact generation are managed through the ODK-based build system and the corresponding GitHub Actions workflows.
 
+For an overview of the automated GitHub Actions workflows, see the [workflow documentation](.github/WORKFLOWS.md).
+
 ## Contact
 
 Please use this GitHub repository's [Issue tracker](https://github.com/MarkusSchilling/fncto/issues) to:
