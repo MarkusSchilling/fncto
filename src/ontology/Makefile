@@ -497,14 +497,14 @@ ifeq ($(MIR),true)
 .PHONY: mirror-pmdco
 .PRECIOUS: $(MIRRORDIR)/pmdco.owl
 mirror-pmdco: | $(TMPDIR)
-	$(ROBOT) convert -I https://w3id.org/pmd/co/3.1.2 -o $(TMPDIR)/$@.owl
+	$(ROBOT) convert -I https://w3id.org/pmd/co/3.0.0 -o $(TMPDIR)/$@.owl
 
 
 ## ONTOLOGY: log_ao
 .PHONY: mirror-log_ao
 .PRECIOUS: $(MIRRORDIR)/log_ao.owl
 mirror-log_ao: | $(TMPDIR)
-	$(ROBOT) convert -I https://w3id.org/pmd/log/log.owl -o $(TMPDIR)/$@.owl
+	$(ROBOT) convert -I https://w3id.org/pmd/log/1.0.2 -o $(TMPDIR)/$@.owl
 
 
 ## ONTOLOGY: nfdicore

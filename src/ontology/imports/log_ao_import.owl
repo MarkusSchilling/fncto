@@ -15,9 +15,9 @@ Prefix(logistics:=<https://w3id.org/pmd/co/logistics/>)
 
 
 Ontology(<https://w3id.org/fncto/imports/log_ao_import.owl>
-<https://w3id.org/fncto/releases/2026-12-02/imports/log_ao_import.owl>
-Annotation(dc:source <https://w3id.org/pmd/log/releases/2026-10-07/log-full.owl>)
-Annotation(owl:versionInfo "2026-12-02")
+<https://w3id.org/fncto/releases/2026-12-10/imports/log_ao_import.owl>
+Annotation(dc:source <https://w3id.org/pmd/log/1.0.2>)
+Annotation(owl:versionInfo "2026-12-10")
 
 Declaration(Class(obo:BFO_0000001))
 Declaration(Class(obo:BFO_0000002))
@@ -48,10 +48,8 @@ Declaration(Class(obo:BFO_0000148))
 Declaration(Class(obo:BFO_0000203))
 Declaration(Class(obo:COB_0000035))
 Declaration(Class(obo:COB_0000082))
-Declaration(Class(obo:IAO_0000003))
 Declaration(Class(obo:IAO_0000005))
 Declaration(Class(obo:IAO_0000007))
-Declaration(Class(obo:IAO_0000009))
 Declaration(Class(obo:IAO_0000030))
 Declaration(Class(obo:IAO_0000033))
 Declaration(Class(obo:IAO_0000104))
@@ -62,10 +60,9 @@ Declaration(Class(obo:OBI_0000245))
 Declaration(Class(obo:OBI_0000260))
 Declaration(Class(obo:OBI_0000571))
 Declaration(Class(obo:OBI_0000835))
-Declaration(Class(obo:OBI_0001931))
+Declaration(Class(obo:OBI_0001930))
 Declaration(Class(obo:OBI_0001933))
 Declaration(Class(terms:Agent))
-Declaration(Class(<http://qudt.org/schema/qudt/Unit>))
 Declaration(Class(skos:Concept))
 Declaration(Class(org:ChangeEvent))
 Declaration(Class(org:FormalOrganization))
@@ -83,14 +80,11 @@ Declaration(Class(<http://xmlns.com/foaf/0.1/Person>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000008>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000524>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000833>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0020023>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0020099>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0020116>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020138>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020216>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0020265>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0020317>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0023002>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0023003>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0023007>))
-Declaration(Class(<https://w3id.org/pmd/co/PMD_0023041>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0040029>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0040030>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0040129>))
@@ -250,7 +244,6 @@ Declaration(ObjectProperty(obo:BFO_0000221))
 Declaration(ObjectProperty(obo:BFO_0000222))
 Declaration(ObjectProperty(obo:BFO_0000223))
 Declaration(ObjectProperty(obo:BFO_0000224))
-Declaration(ObjectProperty(obo:IAO_0000039))
 Declaration(ObjectProperty(obo:IAO_0000136))
 Declaration(ObjectProperty(obo:IAO_0000219))
 Declaration(ObjectProperty(obo:IAO_0000235))
@@ -276,7 +269,6 @@ Declaration(ObjectProperty(obo:RO_0001015))
 Declaration(ObjectProperty(obo:RO_0001025))
 Declaration(ObjectProperty(obo:RO_0002233))
 Declaration(ObjectProperty(obo:RO_0002234))
-Declaration(ObjectProperty(obo:RO_0002328))
 Declaration(ObjectProperty(obo:RO_0002350))
 Declaration(ObjectProperty(obo:RO_0002351))
 Declaration(ObjectProperty(obo:RO_0002352))
@@ -316,26 +308,48 @@ Declaration(ObjectProperty(<http://www.w3.org/ns/prov#used>))
 Declaration(ObjectProperty(<http://www.w3.org/ns/prov#wasDerivedFrom>))
 Declaration(ObjectProperty(<http://www.w3.org/ns/prov#wasGeneratedBy>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0000004>))
-Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0000009>))
-Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0025006>))
-Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0025998>))
-Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0025999>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0040121>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/co/PMD_0040122>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/log/LOG_1900001>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/log/LOG_1900002>))
 Declaration(ObjectProperty(<https://w3id.org/pmd/log/LOG_1900003>))
-Declaration(DataProperty(obo:OBI_0001937))
-Declaration(DataProperty(obo:OBI_0002135))
 Declaration(DataProperty(skos:notation))
 Declaration(DataProperty(org:identifier))
-Declaration(NamedIndividual(<http://qudt.org/vocab/unit/PER-MOL>))
 Declaration(NamedIndividual(org:Head))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020006>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020007>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020008>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020009>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020010>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020011>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020012>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020013>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020014>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020015>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020016>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020017>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020018>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020019>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020027>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020097>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020100>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020107>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020109>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020110>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020111>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020117>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020118>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020119>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020120>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020121>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020122>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020123>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020124>))
+Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020125>))
 Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020217>))
 Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020218>))
 Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020219>))
 Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020242>))
-Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0020368>))
 Declaration(NamedIndividual(<https://w3id.org/pmd/co/PMD_0040128>))
 Declaration(AnnotationProperty(obo:IAO_0000114))
 Declaration(AnnotationProperty(obo:IAO_0000115))
@@ -354,23 +368,14 @@ Declaration(AnnotationProperty(skos:definition))
 Declaration(AnnotationProperty(org:purpose))
 Declaration(AnnotationProperty(logistics:PMD_0000060))
 Declaration(AnnotationProperty(logistics:PMD_0001032))
-Declaration(Datatype(rdfs:Literal))
 ############################
 #   Annotation Properties
 ############################
 
-# Annotation Property: obo:IAO_0000114 (has curation status)
-
-AnnotationAssertion(rdfs:label obo:IAO_0000114 "has curation status"@en)
-
 # Annotation Property: obo:IAO_0000115 (definition)
 
-AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000115 obo:IAO_0000122)
-AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000115 "A property representing the English language definitions of what NCI means by the concept. They may also include information about the definition's source and attribution in a form that can easily be interpreted by software.")
-AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000115 "English language definitions of what NCI means by the concept. These are limited to 1024 characters. They may also include information about the definition's source and attribution in a form that can easily be interpreted by software.")
 AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000115 "The official OBI definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en)
 AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000115 "The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en)
-AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000115 "The official definition.")
 AnnotationAssertion(obo:IAO_0000119 obo:IAO_0000115 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en)
 AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition")
 AnnotationAssertion(rdfs:label obo:IAO_0000115 "definition"@en)
@@ -378,8 +383,8 @@ AnnotationAssertion(rdfs:label obo:IAO_0000115 "textual definition")
 
 # Annotation Property: obo:IAO_0000119 (definition source)
 
-AnnotationAssertion(obo:IAO_0000114 obo:IAO_0000119 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000119 "Formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007"@en)
+AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000119 "formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007"@en)
 AnnotationAssertion(obo:IAO_0000119 obo:IAO_0000119 "Discussion on obo-discuss mailing-list, see http://bit.ly/hgm99w")
 AnnotationAssertion(obo:IAO_0000119 obo:IAO_0000119 "Discussion on obo-discuss mailing-list, see http://bit.ly/hgm99w"@en)
 AnnotationAssertion(obo:IAO_0000119 obo:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en)
@@ -404,7 +409,6 @@ AnnotationAssertion(rdfs:label org:purpose "tiene objetivo"@es)
 # Object Property: obo:BFO_0000050 (part of)
 
 AnnotationAssertion(obo:IAO_0000115 obo:BFO_0000050 "a core relation that holds between a part and its whole"@en)
-AnnotationAssertion(rdfs:label obo:BFO_0000050 "part of")
 AnnotationAssertion(rdfs:label obo:BFO_0000050 "part of"@en)
 InverseObjectProperties(obo:BFO_0000050 obo:BFO_0000051)
 TransitiveObjectProperty(obo:BFO_0000050)
@@ -514,13 +518,6 @@ FunctionalObjectProperty(obo:BFO_0000224)
 ObjectPropertyDomain(obo:BFO_0000224 obo:BFO_0000008)
 ObjectPropertyRange(obo:BFO_0000224 obo:BFO_0000203)
 
-# Object Property: obo:IAO_0000039 (has measurement unit label)
-
-AnnotationAssertion(rdfs:label obo:IAO_0000039 "has measurement unit label"@en)
-SubObjectPropertyOf(obo:IAO_0000039 obo:BFO_0000051)
-FunctionalObjectProperty(obo:IAO_0000039)
-ObjectPropertyRange(obo:IAO_0000039 obo:IAO_0000003)
-
 # Object Property: obo:IAO_0000136 (is about)
 
 AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000136 "A (currently) primitive relation that relates an information artifact to an entity."@en)
@@ -548,7 +545,6 @@ ObjectPropertyRange(obo:IAO_0000235 obo:IAO_0000030)
 
 # Object Property: obo:OBI_0000293 (has specified input)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000293 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0000293 "The inverse property of is specified input of")
 AnnotationAssertion(rdfs:label obo:OBI_0000293 "has specified input"@en)
 SubObjectPropertyOf(obo:OBI_0000293 obo:RO_0000057)
@@ -557,7 +553,6 @@ ObjectPropertyDomain(obo:OBI_0000293 obo:COB_0000035)
 
 # Object Property: obo:OBI_0000295 (is specified input of)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000295 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0000295 "A relation between a completely executed planned process and a continuant participating in that process that is not created during the process. The presence of the continuant during the process is explicitly specified in the plan specification which the process realizes the concretization of.")
 AnnotationAssertion(rdfs:label obo:OBI_0000295 "is specified input of"@en)
 SubObjectPropertyOf(obo:OBI_0000295 obo:RO_0000056)
@@ -565,16 +560,15 @@ ObjectPropertyRange(obo:OBI_0000295 obo:COB_0000035)
 
 # Object Property: obo:OBI_0000299 (has specified output)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000299 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0000299 "The inverse property of is specified output of")
 AnnotationAssertion(rdfs:label obo:OBI_0000299 "has specified output"@en)
+EquivalentObjectProperties(obo:OBI_0000299 ObjectInverseOf(obo:OBI_0000312))
 SubObjectPropertyOf(obo:OBI_0000299 obo:RO_0000057)
 InverseObjectProperties(obo:OBI_0000299 obo:OBI_0000312)
 ObjectPropertyDomain(obo:OBI_0000299 obo:COB_0000035)
 
 # Object Property: obo:OBI_0000312 (is specified output of)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000312 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0000312 "A relation between a completely executed planned process and a continuant participating in that process. The presence of the continuant at the end of the process is explicitly specified in the objective specification which the process realizes the concretization of."@en)
 AnnotationAssertion(rdfs:label obo:OBI_0000312 "is specified output of"@en)
 SubObjectPropertyOf(obo:OBI_0000312 obo:RO_0000056)
@@ -719,12 +713,6 @@ AnnotationAssertion(rdfs:label obo:RO_0002234 "has output"@en)
 SubObjectPropertyOf(obo:RO_0002234 obo:RO_0000057)
 InverseObjectProperties(obo:RO_0002234 obo:RO_0002353)
 
-# Object Property: obo:RO_0002328 (functionally related to)
-
-AnnotationAssertion(obo:IAO_0000115 obo:RO_0002328 "A grouping relationship for any relationship directly involving a function, or that holds because of a function of one of the related entities.")
-AnnotationAssertion(rdfs:label obo:RO_0002328 "functionally related to"@en)
-AnnotationAssertion(skos:definition obo:RO_0002328 "A grouping relationship for any relationship directly involving a function, or that holds because of a function of one of the related entities."@en)
-
 # Object Property: obo:RO_0002350 (member of)
 
 AnnotationAssertion(obo:IAO_0000115 obo:RO_0002350 "is member of is a mereological relation between a item and a collection.")
@@ -746,7 +734,6 @@ IrreflexiveObjectProperty(obo:RO_0002351)
 AnnotationAssertion(obo:IAO_0000115 obo:RO_0002352 "inverse of has input")
 AnnotationAssertion(rdfs:label obo:RO_0002352 "input of"@en)
 SubObjectPropertyOf(obo:RO_0002352 obo:RO_0000056)
-SubObjectPropertyOf(obo:RO_0002352 obo:RO_0002328)
 
 # Object Property: obo:RO_0002353 (output of)
 
@@ -754,7 +741,6 @@ AnnotationAssertion(obo:IAO_0000115 obo:RO_0002353 "inverse of has output")
 AnnotationAssertion(rdfs:label obo:RO_0002353 "is output of"@en)
 AnnotationAssertion(rdfs:label obo:RO_0002353 "output of"@en)
 SubObjectPropertyOf(obo:RO_0002353 obo:RO_0000056)
-SubObjectPropertyOf(obo:RO_0002353 obo:RO_0002328)
 
 # Object Property: obo:STATO_0000102 (executes)
 
@@ -902,7 +888,7 @@ AnnotationAssertion(rdfs:label org:linkedTo "relié à"@fr)
 ObjectPropertyDomain(org:linkedTo org:Organization)
 ObjectPropertyRange(org:linkedTo org:Organization)
 
-# Object Property: org:member (es condición de miembro sobre agente)
+# Object Property: org:member (membro)
 
 AnnotationAssertion(rdfs:label org:member "es condición de miembro sobre agente"@es)
 AnnotationAssertion(rdfs:label org:member "member"@en)
@@ -1046,43 +1032,8 @@ ObjectPropertyRange(org:unitOf org:FormalOrganization)
 
 # Object Property: <https://w3id.org/pmd/co/PMD_0000004> (is subject of)
 
-AnnotationAssertion(obo:IAO_0000114 <https://w3id.org/pmd/co/PMD_0000004> obo:IAO_0000122)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000004> "is subject of"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000004> "Inverse of 'is about'."@en)
-
-# Object Property: <https://w3id.org/pmd/co/PMD_0000009> (has process attribute)
-
-AnnotationAssertion(obo:IAO_0000114 <https://w3id.org/pmd/co/PMD_0000009> obo:IAO_0000122)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000009> "has process attribute"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000009> "A relation between a process and a process attribute that depends on it."@en)
-InverseObjectProperties(<https://w3id.org/pmd/co/PMD_0000009> <https://w3id.org/pmd/co/PMD_0025006>)
-ObjectPropertyDomain(<https://w3id.org/pmd/co/PMD_0000009> obo:BFO_0000015)
-ObjectPropertyRange(<https://w3id.org/pmd/co/PMD_0000009> <https://w3id.org/pmd/co/PMD_0000008>)
-
-# Object Property: <https://w3id.org/pmd/co/PMD_0025006> (process attribute of)
-
-AnnotationAssertion(obo:IAO_0000114 <https://w3id.org/pmd/co/PMD_0025006> obo:IAO_0000122)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0025006> "process attribute of"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0025006> "A relation between a process attribute and a process, which \"bears\" the attribute."@en)
-
-# Object Property: <https://w3id.org/pmd/co/PMD_0025998> (hat relationale Qualität)
-
-AnnotationAssertion(obo:IAO_0000114 <https://w3id.org/pmd/co/PMD_0025998> obo:IAO_0000122)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0025998> "has relational quality"@en)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0025998> "hat relationale Qualität"@de)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0025998> "a relation between an independent continuant (the bearer) and a relational quality, in which the quality specifically depends on the bearer for its existence"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0025998> "eine Beziehung zwischen einem unabhängigen Kontinuum (dem Träger) und einer relationalen Qualität, bei der die Qualität in ihrer Existenz speziell vom Träger abhängt"@de)
-InverseObjectProperties(<https://w3id.org/pmd/co/PMD_0025998> <https://w3id.org/pmd/co/PMD_0025999>)
-ObjectPropertyDomain(<https://w3id.org/pmd/co/PMD_0025998> obo:BFO_0000004)
-ObjectPropertyRange(<https://w3id.org/pmd/co/PMD_0025998> obo:BFO_0000145)
-
-# Object Property: <https://w3id.org/pmd/co/PMD_0025999> (relational quality of)
-
-AnnotationAssertion(obo:IAO_0000114 <https://w3id.org/pmd/co/PMD_0025999> obo:IAO_0000122)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0025999> "relational quality of"@en)
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0025999> "relationale Qualität von"@de)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0025999> "a relation between a relational quality and an independent continuant (the bearer), in which the quality specifically depends on the bearer for its existence"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0025999> "eine Beziehung zwischen einer relationalen Qualität und einem unabhängigen Kontinuum (dem Träger), bei der die Existenz der Qualität speziell vom Träger abhängt"@de)
 
 # Object Property: <https://w3id.org/pmd/co/PMD_0040121> (specifies role)
 
@@ -1126,23 +1077,6 @@ ObjectPropertyRange(<https://w3id.org/pmd/log/LOG_1900003> obo:BFO_0000004)
 ############################
 #   Data Properties
 ############################
-
-# Data Property: obo:OBI_0001937 (has specified numeric value)
-
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0001937 obo:IAO_0000120)
-AnnotationAssertion(obo:IAO_0000115 obo:OBI_0001937 "A relation between a value specification and a number that quantifies it."@en)
-AnnotationAssertion(obo:IAO_0000119 obo:OBI_0001937 "OBI")
-AnnotationAssertion(rdfs:label obo:OBI_0001937 "has specified numeric value")
-SubDataPropertyOf(obo:OBI_0001937 obo:OBI_0002135)
-DataPropertyDomain(obo:OBI_0001937 obo:OBI_0001933)
-
-# Data Property: obo:OBI_0002135 (has specified value)
-
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0002135 obo:IAO_0000123)
-AnnotationAssertion(obo:IAO_0000115 obo:OBI_0002135 "A relation between a value specification and a literal."@en)
-AnnotationAssertion(obo:IAO_0000119 obo:OBI_0002135 "OBI")
-AnnotationAssertion(rdfs:label obo:OBI_0002135 "has specified value"@en)
-DataPropertyDomain(obo:OBI_0002135 obo:OBI_0001933)
 
 # Data Property: org:identifier (tiene identificador)
 
@@ -1338,7 +1272,6 @@ SubClassOf(obo:BFO_0000141 obo:BFO_0000004)
 AnnotationAssertion(rdfs:label obo:BFO_0000145 "relational quality"@en)
 AnnotationAssertion(skos:definition obo:BFO_0000145 "b is a relational quality =Def b is a quality & there exists c and d such that c and d are not identical & b specifically depends on c & b specifically depends on d"@en)
 SubClassOf(obo:BFO_0000145 obo:BFO_0000019)
-SubClassOf(obo:BFO_0000145 ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0025999> obo:BFO_0000002))
 
 # Class: obo:BFO_0000148 (zero-dimensional temporal region)
 
@@ -1364,12 +1297,6 @@ AnnotationAssertion(obo:IAO_0000115 obo:COB_0000082 "A process that is initiated
 AnnotationAssertion(rdfs:label obo:COB_0000082 "planned process"@en)
 SubClassOf(obo:COB_0000082 obo:BFO_0000015)
 
-# Class: obo:IAO_0000003 (measurement unit label)
-
-AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000003 "A measurement unit label is as a label that is part of a scalar measurement datum and denotes a unit of measure."@en)
-AnnotationAssertion(rdfs:label obo:IAO_0000003 "measurement unit label"@en)
-SubClassOf(obo:IAO_0000003 obo:IAO_0000009)
-
 # Class: obo:IAO_0000005 (objective specification)
 
 AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000005 "A directive information entity that describes an intended process endpoint. When part of a plan specification the concretization is realized in a planned process in which the bearer tries to effect the world so that the process endpoint is achieved."@en)
@@ -1384,12 +1311,6 @@ AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000007 "A directive information ent
 AnnotationAssertion(obo:IAO_0000119 obo:IAO_0000007 "OBI Plan and Planned Process branch"@en)
 AnnotationAssertion(rdfs:label obo:IAO_0000007 "action specification"@en)
 SubClassOf(obo:IAO_0000007 obo:IAO_0000033)
-
-# Class: obo:IAO_0000009 (datum label)
-
-AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000009 "A label is a symbol that is part of some other datum and is used to either partially define  the denotation of that datum or to provide a means for identifying the datum as a member of the set of data with the same label"@en)
-AnnotationAssertion(rdfs:label obo:IAO_0000009 "datum label"@en)
-SubClassOf(obo:IAO_0000009 obo:IAO_0000030)
 
 # Class: obo:IAO_0000030 (information content entity)
 
@@ -1443,7 +1364,6 @@ SubClassOf(obo:NCBITaxon_9606 obo:BFO_0000040)
 
 # Class: obo:OBI_0000245 (organization)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000245 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0000245 "An entity that can bear roles, has members, and has a set of organization rules. Members of organizations are either organizations themselves or individual people. Members can bear specific organization member roles that are determined in the organization rules. The organization rules also determine how decisions are made on behalf of the organization by the organization members."@en)
 AnnotationAssertion(obo:IAO_0000119 obo:OBI_0000245 "GROUP: OBI")
 AnnotationAssertion(rdfs:label obo:OBI_0000245 "organization"@en)
@@ -1451,7 +1371,6 @@ SubClassOf(obo:OBI_0000245 obo:BFO_0000040)
 
 # Class: obo:OBI_0000260 (plan)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000260 obo:IAO_0000125)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0000260 "A plan is a realizable entity that is the inheres in a bearer who is committed to realizing it as a completely executed planned process."@en)
 AnnotationAssertion(obo:IAO_0000119 obo:OBI_0000260 "branch derived"@en)
 AnnotationAssertion(rdfs:label obo:OBI_0000260 "plan"@en)
@@ -1460,7 +1379,6 @@ SubClassOf(obo:OBI_0000260 ObjectSomeValuesFrom(obo:RO_0000059 obo:IAO_0000104))
 
 # Class: obo:OBI_0000571 (manufacturer role)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000571 obo:IAO_0000123)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0000571 "Manufacturer role is a role which inheres in a person or organization and which is realized by a manufacturing process."@en)
 AnnotationAssertion(obo:IAO_0000119 obo:OBI_0000571 "OBI")
 AnnotationAssertion(rdfs:label obo:OBI_0000571 "manufacturer role")
@@ -1471,24 +1389,20 @@ SubClassOf(obo:OBI_0000571 ObjectSomeValuesFrom(obo:RO_0000052 ObjectUnionOf(obo
 
 # Class: obo:OBI_0000835 (manufacturer)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0000835 obo:IAO_0000123)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0000835 "A person or organization that has a manufacturer role."@en)
 AnnotationAssertion(rdfs:label obo:OBI_0000835 "manufacturer")
 EquivalentClasses(obo:OBI_0000835 ObjectIntersectionOf(ObjectUnionOf(obo:NCBITaxon_9606 obo:OBI_0000245) ObjectSomeValuesFrom(obo:RO_0000087 obo:OBI_0000571)))
 SubClassOf(obo:OBI_0000835 obo:BFO_0000040)
 SubClassOf(obo:OBI_0000835 ObjectSomeValuesFrom(obo:RO_0000087 obo:OBI_0000571))
 
-# Class: obo:OBI_0001931 (scalar value specification)
+# Class: obo:OBI_0001930 (categorical value specification)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0001931 obo:IAO_0000123)
-AnnotationAssertion(obo:IAO_0000115 obo:OBI_0001931 "A value specification that consists of two parts: a numeral and a unit label"@en)
-AnnotationAssertion(rdfs:label obo:OBI_0001931 "scalar value specification")
-SubClassOf(obo:OBI_0001931 obo:OBI_0001933)
-SubClassOf(obo:OBI_0001931 DataMinCardinality(1 obo:OBI_0001937))
+AnnotationAssertion(obo:IAO_0000115 obo:OBI_0001930 "A value specification that is specifies one category out of a fixed number of nominal categories"@en)
+AnnotationAssertion(rdfs:label obo:OBI_0001930 "categorical value specification")
+SubClassOf(obo:OBI_0001930 obo:OBI_0001933)
 
 # Class: obo:OBI_0001933 (value specification)
 
-AnnotationAssertion(obo:IAO_0000114 obo:OBI_0001933 obo:IAO_0000122)
 AnnotationAssertion(obo:IAO_0000115 obo:OBI_0001933 "An information content entity that specifies a value within a classification scheme or on a quantitative scale."@en)
 AnnotationAssertion(rdfs:label obo:OBI_0001933 "value specification")
 SubClassOf(obo:OBI_0001933 obo:IAO_0000030)
@@ -1496,13 +1410,6 @@ SubClassOf(obo:OBI_0001933 obo:IAO_0000030)
 # Class: terms:Agent (terms:Agent)
 
 EquivalentClasses(terms:Agent <http://xmlns.com/foaf/0.1/Agent>)
-
-# Class: <http://qudt.org/schema/qudt/Unit> (Unit)
-
-AnnotationAssertion(rdfs:label <http://qudt.org/schema/qudt/Unit> "Unit")
-AnnotationAssertion(skos:definition <http://qudt.org/schema/qudt/Unit> "A unit of measure, or unit, is a particular quantity value that has been chosen as a scale for measuring other quantities the same kind (more generally of equivalent dimension). 
-For example, the meter is a quantity of length that has been rigorously defined and standardized by the BIPM (International Board of Weights and Measures).  Any measurement of the length can be expressed as a number multiplied by the unit meter. 
-More formally, the value of a physical quantity Q with respect to a unit (U) is expressed as the scalar multiple of a real number (n) and U, as  $Q = nU$."@en)
 
 # Class: org:ChangeEvent (Évènement)
 
@@ -1610,12 +1517,10 @@ SubClassOf(<http://xmlns.com/foaf/0.1/Person> <http://xmlns.com/foaf/0.1/Agent>)
 
 # Class: <https://w3id.org/pmd/co/PMD_0000008> (process attribute)
 
-AnnotationAssertion(obo:IAO_0000114 <https://w3id.org/pmd/co/PMD_0000008> obo:IAO_0000122)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000008> "process attribute"@en)
 AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0000008> "process characteristic"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000008> "a process attribute is a dependent occurrent that existentially depends on a process."@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0000008> obo:BFO_0000003)
-SubClassOf(<https://w3id.org/pmd/co/PMD_0000008> ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0025006> obo:BFO_0000015))
 
 # Class: <https://w3id.org/pmd/co/PMD_0000524> (assembling process)
 
@@ -1638,6 +1543,27 @@ SubClassOf(<https://w3id.org/pmd/co/PMD_0000833> obo:COB_0000035)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0000833> ObjectSomeValuesFrom(obo:OBI_0000293 ObjectUnionOf(obo:BFO_0000027 obo:BFO_0000030)))
 SubClassOf(<https://w3id.org/pmd/co/PMD_0000833> ObjectSomeValuesFrom(obo:OBI_0000299 ObjectUnionOf(obo:BFO_0000027 obo:BFO_0000030)))
 
+# Class: <https://w3id.org/pmd/co/PMD_0020023> (metallic grain structures)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020023> "metallic grain structures"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020023> "The metallic grain structures is a categorical value specification that specifies value of the  metallic grain structure quality. It describes the morphology of polycrystalline metallic materials. Polycrystalline metallic materials will typically form their grain structures as one of those categories or a transition or mixture state of those."@en)
+EquivalentClasses(<https://w3id.org/pmd/co/PMD_0020023> ObjectOneOf(<https://w3id.org/pmd/co/PMD_0020027> <https://w3id.org/pmd/co/PMD_0020097> <https://w3id.org/pmd/co/PMD_0020100> <https://w3id.org/pmd/co/PMD_0020107> <https://w3id.org/pmd/co/PMD_0020109> <https://w3id.org/pmd/co/PMD_0020110> <https://w3id.org/pmd/co/PMD_0020111>))
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020023> obo:OBI_0001930)
+
+# Class: <https://w3id.org/pmd/co/PMD_0020099> (bravais lattice (3D))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020099> "bravais lattice (3D)"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020099> "The bravais lattice is a categorical value specification that specifies value of the crystal structure quality. It describes the possible geometric arrangement of lattice points in a crystal. The present descriptor is limited to the 14 possible three-dimensional arrangements."@en)
+EquivalentClasses(<https://w3id.org/pmd/co/PMD_0020099> ObjectOneOf(<https://w3id.org/pmd/co/PMD_0020006> <https://w3id.org/pmd/co/PMD_0020007> <https://w3id.org/pmd/co/PMD_0020008> <https://w3id.org/pmd/co/PMD_0020009> <https://w3id.org/pmd/co/PMD_0020010> <https://w3id.org/pmd/co/PMD_0020011> <https://w3id.org/pmd/co/PMD_0020012> <https://w3id.org/pmd/co/PMD_0020013> <https://w3id.org/pmd/co/PMD_0020014> <https://w3id.org/pmd/co/PMD_0020015> <https://w3id.org/pmd/co/PMD_0020016> <https://w3id.org/pmd/co/PMD_0020017> <https://w3id.org/pmd/co/PMD_0020018> <https://w3id.org/pmd/co/PMD_0020019>))
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020099> obo:OBI_0001930)
+
+# Class: <https://w3id.org/pmd/co/PMD_0020116> (aggregate state value)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020116> "aggregate state value"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020116> "The aggregate state value is a categorical value specification that specifies value of the aggregate state quality."@en)
+EquivalentClasses(<https://w3id.org/pmd/co/PMD_0020116> ObjectOneOf(<https://w3id.org/pmd/co/PMD_0020117> <https://w3id.org/pmd/co/PMD_0020118> <https://w3id.org/pmd/co/PMD_0020119> <https://w3id.org/pmd/co/PMD_0020120> <https://w3id.org/pmd/co/PMD_0020121> <https://w3id.org/pmd/co/PMD_0020122> <https://w3id.org/pmd/co/PMD_0020123> <https://w3id.org/pmd/co/PMD_0020124> <https://w3id.org/pmd/co/PMD_0020125>))
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020116> obo:OBI_0001930)
+
 # Class: <https://w3id.org/pmd/co/PMD_0020138> (lot)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020138> "lot"@en)
@@ -1645,50 +1571,12 @@ AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020138> "A lot
 EquivalentClasses(<https://w3id.org/pmd/co/PMD_0020138> <https://w3id.org/pmd/log/LOG_1000037>)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0020138> obo:BFO_0000027)
 
-# Class: <https://w3id.org/pmd/co/PMD_0020216> (DEPRECATED order scale value)
+# Class: <https://w3id.org/pmd/co/PMD_0020216> (order scale value)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020216> "DEPRECATED order scale value"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020216> "DEPRECATED Mögliche Werte der charakteristischen Länge, über die strukturelle Zusammenhänge in einem Material bestehen bleiben"@de)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020216> "DEPRECATED possible values of characteristic length over which structural correlations persist in a material"@en)
-
-# Class: <https://w3id.org/pmd/co/PMD_0020265> (property)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020265> "property"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020265> "property is a collection class for entities that are either qualites (represent a state) or realizable entities (represent a behavior)"@en)
-SubClassOf(<https://w3id.org/pmd/co/PMD_0020265> obo:BFO_0000020)
-
-# Class: <https://w3id.org/pmd/co/PMD_0020317> (an objects property)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020317> "an objects property"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020317> "a 'property by bearer' that indicates that its bearer is an object")
-EquivalentClasses(<https://w3id.org/pmd/co/PMD_0020317> ObjectUnionOf(ObjectSomeValuesFrom(obo:RO_0000052 obo:BFO_0000030) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0025999> obo:BFO_0000030)))
-SubClassOf(<https://w3id.org/pmd/co/PMD_0020317> <https://w3id.org/pmd/co/PMD_0023003>)
-
-# Class: <https://w3id.org/pmd/co/PMD_0023002> (facetted property)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0023002> "facetted property"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0023002> "an specifically dependent continuant that is giving more detail to an other property or about its bearer"@en)
-SubClassOf(<https://w3id.org/pmd/co/PMD_0023002> <https://w3id.org/pmd/co/PMD_0020265>)
-
-# Class: <https://w3id.org/pmd/co/PMD_0023003> (property by bearer)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0023003> "property by bearer"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0023003> "is a facetted property that indicates the type of its bearer")
-SubClassOf(<https://w3id.org/pmd/co/PMD_0023003> <https://w3id.org/pmd/co/PMD_0023002>)
-
-# Class: <https://w3id.org/pmd/co/PMD_0023007> (an object aggregates property)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0023007> "an object aggregates property"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0023007> "a 'property by bearer' that indicates that its bearer is an object aggregate"@en)
-EquivalentClasses(<https://w3id.org/pmd/co/PMD_0023007> ObjectUnionOf(ObjectSomeValuesFrom(obo:RO_0000052 obo:BFO_0000027) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0025999> obo:BFO_0000027)))
-SubClassOf(<https://w3id.org/pmd/co/PMD_0023007> <https://w3id.org/pmd/co/PMD_0023003>)
-
-# Class: <https://w3id.org/pmd/co/PMD_0023041> (a sites property)
-
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0023041> "a sites property"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0023041> "a 'property by bearer' that indicates that its bearer is a site"@en)
-EquivalentClasses(<https://w3id.org/pmd/co/PMD_0023041> ObjectUnionOf(ObjectSomeValuesFrom(obo:RO_0000052 obo:BFO_0000029) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0025999> obo:BFO_0000029)))
-SubClassOf(<https://w3id.org/pmd/co/PMD_0023041> <https://w3id.org/pmd/co/PMD_0023003>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020216> "order scale value"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020216> "possible values of characteristic length over which structural correlations persist in a material"@en)
+EquivalentClasses(<https://w3id.org/pmd/co/PMD_0020216> ObjectOneOf(<https://w3id.org/pmd/co/PMD_0020217> <https://w3id.org/pmd/co/PMD_0020218> <https://w3id.org/pmd/co/PMD_0020219> <https://w3id.org/pmd/co/PMD_0020242>))
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020216> obo:OBI_0001930)
 
 # Class: <https://w3id.org/pmd/co/PMD_0040029> (geospatial site)
 
@@ -2860,10 +2748,6 @@ SubClassOf(<https://w3id.org/pmd/log/LOG_1000146> ObjectSomeValuesFrom(obo:BFO_0
 #   Named Individuals
 ############################
 
-# Individual: <http://qudt.org/vocab/unit/PER-MOL> (<http://qudt.org/vocab/unit/PER-MOL>)
-
-ClassAssertion(<http://qudt.org/schema/qudt/Unit> <http://qudt.org/vocab/unit/PER-MOL>)
-
 # Individual: org:Head (director ejecutivo)
 
 AnnotationAssertion(rdfs:label org:Head "director ejecutivo"@es)
@@ -2873,41 +2757,154 @@ AnnotationAssertion(rdfs:label org:Head "responsabile"@it)
 AnnotationAssertion(rdfs:label org:Head "responsable"@fr)
 ClassAssertion(org:Role org:Head)
 
-# Individual: <https://w3id.org/pmd/co/PMD_0020217> (DEPRECATED short range order)
+# Individual: <https://w3id.org/pmd/co/PMD_0020006> (bravais lattice triclinic primitive)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020217> "DEPRECATED short range order"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020217> "DEPRECATED periodic arrangement of structural features up to a few entities"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020217> "DEPRECATED periodische Anordnung von Strukturmerkmalen bis hin zu wenigen Einheiten"@de)
-ClassAssertion(<https://w3id.org/pmd/co/PMD_0020216> <https://w3id.org/pmd/co/PMD_0020217>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020006> "bravais lattice triclinic primitive"@en)
 
-# Individual: <https://w3id.org/pmd/co/PMD_0020218> (DEPRECATED medium range order)
+# Individual: <https://w3id.org/pmd/co/PMD_0020007> (bravais lattice monoclinic primitive)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020218> "DEPRECATED medium range order"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020218> "DEPRECATED periodic arrangement of structural features of many entities"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020218> "DEPRECATED periodische Anordnung struktureller Merkmale vieler Entitäten"@de)
-ClassAssertion(<https://w3id.org/pmd/co/PMD_0020216> <https://w3id.org/pmd/co/PMD_0020218>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020007> "bravais lattice monoclinic primitive"@en)
 
-# Individual: <https://w3id.org/pmd/co/PMD_0020219> (DEPRECATED long range order)
+# Individual: <https://w3id.org/pmd/co/PMD_0020008> (bravais lattice monoclinic base-centered)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020219> "DEPRECATED long range order"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020219> "DEPRECATED periodic arrangement of structural features of virtually all entities"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020219> "DEPRECATED periodische Anordnung struktureller Merkmale praktisch aller Entitäten"@de)
-ClassAssertion(<https://w3id.org/pmd/co/PMD_0020216> <https://w3id.org/pmd/co/PMD_0020219>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020008> "bravais lattice monoclinic base-centered"@en)
 
-# Individual: <https://w3id.org/pmd/co/PMD_0020242> (DEPRECATED no range order)
+# Individual: <https://w3id.org/pmd/co/PMD_0020009> (bravais lattice orthorombic primitive)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020242> "DEPRECATED no range order"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020242> "DEPRECATED keine periodische Anordnung struktureller Merkmale von Entitäten"@de)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020242> "DEPRECATED no periodic arrangement of structural features of entites"@en)
-ClassAssertion(<https://w3id.org/pmd/co/PMD_0020216> <https://w3id.org/pmd/co/PMD_0020242>)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020009> "bravais lattice orthorombic primitive"@en)
 
-# Individual: <https://w3id.org/pmd/co/PMD_0020368> (avogadro number)
+# Individual: <https://w3id.org/pmd/co/PMD_0020010> (bravais lattice orthorhombic base-centered)
 
-AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020368> "avogadro number"@en)
-AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020368> "The Avogadro number"@en)
-ClassAssertion(obo:OBI_0001931 <https://w3id.org/pmd/co/PMD_0020368>)
-ObjectPropertyAssertion(obo:IAO_0000039 <https://w3id.org/pmd/co/PMD_0020368> <http://qudt.org/vocab/unit/PER-MOL>)
-DataPropertyAssertion(obo:OBI_0001937 <https://w3id.org/pmd/co/PMD_0020368> "602214086000000000000000"^^xsd:decimal)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020010> "bravais lattice orthorhombic base-centered"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020011> (bravais lattice orthorhombic body-centered)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020011> "bravais lattice orthorhombic body-centered"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020012> (bravais lattice orthorhombic face-centered)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020012> "bravais lattice orthorhombic face-centered"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020013> (bravais lattice tetragonal primitive)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020013> "bravais lattice tetragonal primitive"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020014> (bravais lattice tetragonal body-centered)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020014> "bravais lattice tetragonal body-centered"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020015> (bravais lattice hexagonal rhombohedral primitive)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020015> "bravais lattice hexagonal rhombohedral primitive"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020016> (bravais lattice hexagonal hexagonal primitive)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020016> "bravais lattice hexagonal hexagonal primitive"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020017> (bravais lattice cubic primitive)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020017> "bravais lattice cubic primitive"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020018> (bravais lattice cubic body-centered)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020018> "bravais lattice cubic body-centered"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020019> (bravais lattice cubic face-centered)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020019> "bravais lattice cubic face-centered"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020027> (bainite)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020027> "bainite"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020097> (austenite)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020097> "austenite"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020100> (ferrite)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020100> "ferrite"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020107> (ledeburite)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020107> "ledeburite"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020109> (pearlite)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020109> "pearlite"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020110> (widmanstatten structure)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020110> "widmanstatten structure"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020111> (martensite)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020111> "martensite"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020117> (aggregate state solid)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020117> "aggregate state solid"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020117> "A state where the bonds between entities transmit shear forces."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020118> (aggregate state liquid)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020118> "aggregate state liquid"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020118> "A state where the bonds of the entities transmit no shear force."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020119> (aggregate state gaseous)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020119> "aggregate state gaseous"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020119> "A state where the entities have no bonding."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020120> (aggregate state plasma)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020120> "aggregate state plasma"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020120> "An aggregate state where the entities are atom nuclei and have no bonds."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020121> (aggregate state atom gas)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020121> "aggregate state atom gas"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020121> "A gaseous state where the gas entities are atoms."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020122> (aggregate state supercritical fluid)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020122> "aggregate state supercritical fluid"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020122> "A state with strong bindings between entities that do not transmit shear force."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020123> (aggregate state mesomorphic)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020123> "aggregate state mesomorphic"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020123> "A state where some bonds transmit shear stresses and some do not."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020124> (aggregate state suprafluid)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020124> "aggregate state suprafluid"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020124> "A state with frictionless binding that transmits no shear force between entities."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020125> (aggregate state suprasolid)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020125> "aggregate state suprasolid"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020125> "A state that exhibits suprafluid and solid properties."@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020217> (short range order)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020217> "short range order"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020217> "periodic arrangement of structural features up to a few entities"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020218> (medium range order)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020218> "medium range order"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020218> "periodic arrangement of structural features of many entities"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020219> (long range order)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020219> "long range order"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020219> "periodic arrangement of structural features of virtually all entities"@en)
+
+# Individual: <https://w3id.org/pmd/co/PMD_0020242> (no range order)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020242> "no range order"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020242> "no periodic arrangement of structural features of entites"@en)
 
 # Individual: <https://w3id.org/pmd/co/PMD_0040128> (GS1 GLN Specifications)
 
@@ -2931,12 +2928,12 @@ SubClassOf(ObjectIntersectionOf(<https://w3id.org/pmd/log/LOG_1000001> ObjectSom
 DisjointClasses(obo:BFO_0000004 obo:BFO_0000020 obo:BFO_0000031)
 DisjointClasses(obo:BFO_0000006 obo:BFO_0000029 obo:BFO_0000140)
 DisjointClasses(obo:BFO_0000008 obo:BFO_0000011 obo:BFO_0000015 obo:BFO_0000035)
+DifferentIndividuals(<https://w3id.org/pmd/co/PMD_0020006> <https://w3id.org/pmd/co/PMD_0020007> <https://w3id.org/pmd/co/PMD_0020008> <https://w3id.org/pmd/co/PMD_0020009> <https://w3id.org/pmd/co/PMD_0020010> <https://w3id.org/pmd/co/PMD_0020011> <https://w3id.org/pmd/co/PMD_0020012> <https://w3id.org/pmd/co/PMD_0020013> <https://w3id.org/pmd/co/PMD_0020014> <https://w3id.org/pmd/co/PMD_0020015> <https://w3id.org/pmd/co/PMD_0020016> <https://w3id.org/pmd/co/PMD_0020017> <https://w3id.org/pmd/co/PMD_0020018> <https://w3id.org/pmd/co/PMD_0020019>)
+DifferentIndividuals(<https://w3id.org/pmd/co/PMD_0020117> <https://w3id.org/pmd/co/PMD_0020118> <https://w3id.org/pmd/co/PMD_0020119> <https://w3id.org/pmd/co/PMD_0020120> <https://w3id.org/pmd/co/PMD_0020121> <https://w3id.org/pmd/co/PMD_0020122> <https://w3id.org/pmd/co/PMD_0020123> <https://w3id.org/pmd/co/PMD_0020124> <https://w3id.org/pmd/co/PMD_0020125>)
 SubObjectPropertyOf(ObjectPropertyChain(obo:BFO_0000051 obo:RO_0000057) obo:RO_0000057)
-SubObjectPropertyOf(ObjectPropertyChain(obo:BFO_0000051 <https://w3id.org/pmd/co/PMD_0025998>) <https://w3id.org/pmd/co/PMD_0025998>)
 SubObjectPropertyOf(ObjectPropertyChain(obo:BFO_0000055 obo:RO_0000059) obo:STATO_0000102)
 SubObjectPropertyOf(ObjectPropertyChain(obo:RO_0001025 obo:BFO_0000050) obo:RO_0001025)
 SubObjectPropertyOf(ObjectPropertyChain(org:resultedFrom org:originalOrganization) <http://www.w3.org/ns/prov#wasDerivedFrom>)
-SubObjectPropertyOf(ObjectPropertyChain(<https://w3id.org/pmd/co/PMD_0025999> obo:BFO_0000050) <https://w3id.org/pmd/co/PMD_0025999>)
 DLSafeRule(Body(ClassAtom(obo:BFO_0000016 Variable(<urn:swrl:var#d>)) ObjectPropertyAtom(obo:RO_0000053 Variable(<urn:swrl:var#e>) Variable(<urn:swrl:var#d>)))Head(ObjectPropertyAtom(obo:RO_0000091 Variable(<urn:swrl:var#e>) Variable(<urn:swrl:var#d>))))
 DLSafeRule(Body(ClassAtom(obo:BFO_0000019 Variable(<urn:swrl:var#d>)) ObjectPropertyAtom(obo:RO_0000053 Variable(<urn:swrl:var#e>) Variable(<urn:swrl:var#d>)))Head(ObjectPropertyAtom(obo:RO_0000086 Variable(<urn:swrl:var#e>) Variable(<urn:swrl:var#d>))))
 DLSafeRule(Body(ClassAtom(obo:BFO_0000023 Variable(<urn:swrl:var#d>)) ObjectPropertyAtom(obo:RO_0000053 Variable(<urn:swrl:var#e>) Variable(<urn:swrl:var#d>)))Head(ObjectPropertyAtom(obo:RO_0000087 Variable(<urn:swrl:var#e>) Variable(<urn:swrl:var#d>))))
