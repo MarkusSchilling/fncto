@@ -341,7 +341,7 @@ prepare_release_fast:
 # use, by the prepare_release rule itself or by other ODK scripts.
 .PHONY: copy_release_files
 copy_release_files:
-	rsync -R $(RELEASE_ASSETS) $(RELEASEDIR)
+	cp $(RELEASE_ASSETS) $(RELEASEDIR)
 
 # All released assets, in their final location within the release
 RELEASE_ASSETS_AFTER_RELEASE=$(foreach n,$(RELEASE_ASSETS), $(RELEASEDIR)/$(n))
@@ -598,7 +598,7 @@ $(ONT)-base.owl: $(EDIT_PREPROCESSED) $(OTHER_SRC) $(IMPORT_FILES)
 	reason --reasoner $(REASONER) --equivalent-classes-allowed asserted-only --exclude-tautologies structural --annotate-inferred-axioms false \
 	relax $(RELAX_OPTIONS) \
 	reduce -r $(REASONER) $(REDUCE_OPTIONS) \
-	remove --base-iri $(URIBASE)/FNCTO --axioms external --preserve-structure false --trim false \
+	remove --base-iri $(URIBASE)/fncto/FNCTO --axioms external --preserve-structure false --trim false \
 	$(SHARED_ROBOT_COMMANDS) \
 	annotate --link-annotation http://purl.org/dc/elements/1.1/type http://purl.obolibrary.org/obo/IAO_8000001 \
 		--ontology-iri $(ONTBASE)/$@ $(ANNOTATE_ONTOLOGY_VERSION) \
