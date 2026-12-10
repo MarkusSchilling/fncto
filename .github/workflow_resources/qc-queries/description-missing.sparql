@@ -1,15 +1,35 @@
 PREFIX owl: <http://www.w3.org/2002/07/owl#>
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-# every pmd resource needs a description
-SELECT ?a ?l WHERE {
-    values ?t {owl:Class owl:ObjectProperty owl:DatatypeProperty}
-    ?a rdf:type ?t .
-    ?a rdfs:label ?l . 
-    FILTER REGEX (str(?a), "w3id.org/fncto", "i") .
-    OPTIONAL {
-       ?a <http://www.w3.org/2004/02/skos/core#definition> ?d .
-    }
-   FILTER (!BOUND(?d))
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX IAO: <http://purl.obolibrary.org/obo/IAO_>
 
+# Every FNCTO-owned class or property must have a definition.
+
+SELECT DISTINCT ?a ?l
+WHERE {
+    VALUES ?t {
+        owl:Class
+        owl:ObjectProperty
+        owl:DatatypeProperty
+    }
+
+    ?a rdf:type ?t ;
+       rdfs:label ?l .
+
+    FILTER(
+        STRSTARTS(
+            STR(?a),
+            "https://w3id.org/fncto/FNCTO_"
+        )
+    )
+
+    FILTER NOT EXISTS {
+        ?a ?definitionProperty ?definition .
+
+        VALUES ?definitionProperty {
+            IAO:0000115
+            skos:definition
+        }
+    }
 }
