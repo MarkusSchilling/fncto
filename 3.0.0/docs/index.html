@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="None" /><link rel="canonical" href="https://MarkusSchilling.github.io/fncto/docs/" />
+      <link rel="shortcut icon" href="img/favicon.ico" />
+    <title>Full-Notch Creep Test Ontology (FNCTO)</title>
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="assets/stylesheets/mkdocs_d2_plugin.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Welcome";
+        var mkdocs_page_input_path = "index.md";
+        var mkdocs_page_url = "/fncto/docs/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="." class="icon icon-home"> Full-Notch Creep Test Ontology (FNCTO)
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Welcome</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#ontological-foundations">Ontological foundations</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ontology-metadata">Ontology metadata</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#related-publication">Related publication</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#main-use-case">Main use case</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#important-links">Important links</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#documentation">Documentation</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="intro/">Introduction</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="versions/">Versions</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="cite/">Cite</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="contributing/">Contributing</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="publications/">Publications</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="references/">References</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="acknowledgements/">Acknowledgements</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href=".">Full-Notch Creep Test Ontology (FNCTO)</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Welcome</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <p><img alt="Build Status" src="https://github.com/MarkusSchilling/fncto/actions/workflows/qc.yml/badge.svg" /></p>
+<h1 id="full-notch-creep-test-ontology-fncto">Full-Notch Creep Test Ontology (FNCTO)</h1>
+<!--@Document_indicator: Text,links -->
+
+<p>Welcome to the <strong>Full-Notch Creep Test Ontology (FNCTO)</strong>, an application ontology for the semantic representation of Full-Notch Creep Test experiments and the resulting materials testing data.</p>
+<p>FNCTO supports the structured representation of polymer materials, test specimens, specimen preparation, testing equipment, test conditions, measurement data, evaluation procedures, and derived results. It provides the concepts and relations needed to connect these elements within a consistent and machine-readable description of an FNCT experiment.</p>
+<p>The ontology is intended in particular to support the mapping and script-based transformation of raw data and metadata from FNCT testing systems, laboratory records, and evaluation files into semantic representations. The resulting data can be integrated into knowledge graphs and subsequently queried, compared, validated, and reused across experiments, materials, testing environments, and data-processing workflows.</p>
+<p>FNCTO is developed at the <a href="https://www.bam.de/">Bundesanstalt für Materialforschung und -prüfung (BAM)</a> / Federal Institute for Materials Research and Testing in Berlin, Germany.</p>
+<h2 id="ontological-foundations">Ontological foundations</h2>
+<p>FNCTO builds upon the <a href="https://github.com/materialdigital/core-ontology">PMD Core Ontology (PMDco)</a>, a mid-level ontology developed within the <a href="https://material-digital.de/">Platform MaterialDigital</a>. FNCTO is aligned with the PMDco 3.x series and specializes its general concepts for materials, processes, test specimens, testing equipment, measurements, values, and information objects for the FNCT domain.</p>
+<p>The ontology also reuses relevant concepts from:</p>
+<ul>
+<li>the <a href="https://github.com/materialdigital/application-ontologies/tree/main/log">PMD logistics module</a>,</li>
+<li>the <a href="https://github.com/ISE-FIZKarlsruhe/nfdicore">NFDI Core Ontology</a>,</li>
+<li>and the Basic Formal Ontology (BFO) through its ontological foundations.</li>
+</ul>
+<p>This alignment supports semantic interoperability with materials science ontologies, laboratory data models, research data infrastructures, and knowledge graphs.</p>
+<h2 id="ontology-metadata">Ontology metadata</h2>
+<ul>
+<li><strong>Title:</strong> Full-Notch Creep Test Ontology</li>
+<li><strong>Abbreviation:</strong> FNCTO</li>
+<li><strong>Namespace:</strong> <a href="https://w3id.org/fncto">https://w3id.org/fncto</a></li>
+<li><strong>Prefix:</strong> <code>fncto</code></li>
+<li><strong>Entity IRI pattern:</strong> <code>https://w3id.org/fncto/FNCTO_XXXXXXX</code></li>
+<li><strong>Language:</strong> OWL</li>
+<li><strong>Repository:</strong> <a href="https://github.com/MarkusSchilling/fncto">https://github.com/MarkusSchilling/fncto</a></li>
+<li><strong>Latest release:</strong> <a href="https://w3id.org/fncto/fncto.owl">fncto.owl</a></li>
+<li><strong>Editors’ version:</strong> <a href="https://github.com/MarkusSchilling/fncto/blob/main/src/ontology/fncto-edit.owl">fncto-edit.owl</a></li>
+<li><strong>Human-readable documentation:</strong> <a href="https://MarkusSchilling.github.io/fncto/docs/">https://MarkusSchilling.github.io/fncto/docs/</a></li>
+<li><strong>Persistent documentation link:</strong> <a href="https://w3id.org/fncto/docs">https://w3id.org/fncto/docs</a></li>
+<li><strong>Ontology development framework:</strong> <a href="https://github.com/INCATools/ontology-development-kit">Ontology Development Kit (ODK)</a></li>
+<li><strong>Developing institution:</strong> <a href="https://www.bam.de/">Bundesanstalt für Materialforschung und -prüfung (BAM)</a></li>
+<li><strong>Issue tracker:</strong> <a href="https://github.com/MarkusSchilling/fncto/issues">https://github.com/MarkusSchilling/fncto/issues</a></li>
+</ul>
+<h3 id="related-publication">Related publication</h3>
+<p>The original OntoFNCT and its use for FAIR data in polymer testing are described in:</p>
+<blockquote>
+<p><strong>FAIR data in mechanical testing of polymers: Implementation of the full-notch creep test ontology (OntoFNCT).</strong><br />
+<em>Results in Engineering</em>, 2026.<br />
+DOI: <a href="https://doi.org/10.1016/j.rineng.2026.110549">10.1016/j.rineng.2026.110549</a></p>
+</blockquote>
+<p>The current FNCTO repository represents a revised and further developed version of this ontology. It is being migrated to the PMDco 3.x series and extended through updated definitions, classifications, axioms, and alignments with additional ontological resources.</p>
+<h2 id="main-use-case">Main use case</h2>
+<p>The main use case of FNCTO is the semantic representation of data generated during the execution and evaluation of Full-Notch Creep Test experiments.</p>
+<p>A typical FNCTO-supported workflow comprises:</p>
+<ol>
+<li>collecting raw measurement data and metadata from an FNCT testing system;</li>
+<li>collecting complementary information about the material, test specimen, specimen preparation, testing equipment, test conditions, and evaluation procedures;</li>
+<li>mapping source data fields and values to terms from FNCTO and its imported ontologies;</li>
+<li>transforming the mapped data into a machine-readable semantic representation;</li>
+<li>connecting measurement values with units, test conditions, specimens, processes, and provenance information;</li>
+<li>integrating raw measurement data with calculated or otherwise derived evaluation results;</li>
+<li>validating the resulting semantic data;</li>
+<li>loading the data into a knowledge graph;</li>
+<li>and querying, comparing, analysing, and reusing FNCT data across experiments and materials.</li>
+</ol>
+<p>One intended implementation is the fer of data directly from an FNCT testing system, together with associated evaluation data, into a semantic format based on FNCTO.</p>
+<h2 id="important-links">Important links</h2>
+<ul>
+<li><a href="https://github.com/MarkusSchilling/fncto">FNCTO GitHub repository</a></li>
+<li><a href="https://w3id.org/fncto/fncto.owl">Latest ontology release</a></li>
+<li>https://github.com/MarkusSchilling/fncto/blob/main/src/ontology/fncto-edit.owl</li>
+<li><a href="https://MarkusSchilling.github.io/fncto/docs/">Ontology documentation</a></li>
+<li><a href="https://w3id.org/fncto/docs">Persistent documentation link</a></li>
+<li><a href="https://MarkusSchilling.github.io/fncto/docs/">Ontology classes and properties</a></li>
+<li><a href="https://github.com/MarkusSchilling/fncto/issues">Issue tracker</a></li>
+<li><a href="https://doi.org/10.1016/j.rineng.2026.110549">Related OntoFNCT publication</a></li>
+</ul>
+<h2 id="documentation">Documentation</h2>
+<p>This documentation provides information about:</p>
+<ul>
+<li>the purpose and scope of FNCTO,</li>
+<li>the structure of the ontology,</li>
+<li>its ontological foundations and imported resources,</li>
+<li>the representation of FNCT experiments and resulting data,</li>
+<li>ontology development and contribution procedures.</li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="intro/" class="btn btn-neutral float-right" title="Introduction">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+    
+      <span><a href="intro/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = ".";</script>
+    <script src="js/theme_extra.js"></script>
+    <script src="js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
+
+<!--
+MkDocs version : 1.6.1
+Build Date UTC : 2026-12-10 21:26:31.042882+00:00
+-->

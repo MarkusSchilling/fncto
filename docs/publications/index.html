@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://MarkusSchilling.github.io/fncto/docs/publications/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Publications - Full-Notch Creep Test Ontology (FNCTO)</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../assets/stylesheets/mkdocs_d2_plugin.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Publications";
+        var mkdocs_page_input_path = "publications.md";
+        var mkdocs_page_url = "/fncto/docs/publications/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Full-Notch Creep Test Ontology (FNCTO)
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Welcome</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../intro/">Introduction</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../versions/">Versions</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cite/">Cite</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../contributing/">Contributing</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Publications</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#fnct-ontology-and-semantic-fnct-data">FNCT ontology and semantic FNCT data</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#implementation-of-ontofnct">Implementation of OntoFNCT</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#digital-fnct-data-management">Digital FNCT data management</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#experimental-foundations-fnct-pe-hd-and-environmental-stress-cracking">Experimental foundations: FNCT, PE-HD, and environmental stress cracking</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#environmental-effects-of-biodiesel-and-diesel">Environmental effects of biodiesel and diesel</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#craze-and-crack-development-in-pe-hd">Craze and crack development in PE-HD</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#crack-propagation-and-fracture-behaviour">Crack propagation and fracture behaviour</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#validation-and-verification-of-the-fnct">Validation and verification of the FNCT</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ontological-foundations-and-semantic-modelling">Ontological foundations and semantic modelling</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#pmd-core-ontology-30">PMD Core Ontology 3.0</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tensile-test-ontology">Tensile Test Ontology</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#semantic-integration-of-laboratory-data">Semantic integration of laboratory data</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#ontology-based-representation-of-experimental-workflows">Ontology-based representation of experimental workflows</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#ontology-resource">Ontology resource</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#further-publications">Further publications</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../references/">References</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../acknowledgements/">Acknowledgements</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Full-Notch Creep Test Ontology (FNCTO)</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Publications</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="publications">Publications</h1>
+<p>This page provides publications related to the Full-Notch Creep Test Ontology (FNCTO), its predecessor OntoFNCT, the experimental foundations of the Full-Notch Creep Test, and the semantic representation of materials testing data.</p>
+<p>The publications are grouped according to their relevance to FNCTO. Within each section, publications are listed in reverse chronological order.</p>
+<h2 id="fnct-ontology-and-semantic-fnct-data">FNCT ontology and semantic FNCT data</h2>
+<p>The following publications describe the original OntoFNCT, semantic FNCT data representations, and workflows for transforming and evaluating data from Full-Notch Creep Test experiments.</p>
+<h3 id="implementation-of-ontofnct">Implementation of OntoFNCT</h3>
+<p>This publication introduces the original Full-Notch Creep Test Ontology, describes its alignment with the FNCT test standard, and demonstrates the semantic representation and automated evaluation of experimental FNCT data:</p>
+<ul>
+<li><a href="https://doi.org/10.1016/j.rineng.2026.110549">Schilling, M., Marschall, N., Niebergall, U. and Böhning, M. – FAIR data in mechanical testing of polymers: Implementation of the full-notch creep test ontology (OntoFNCT) (2026)</a></li>
+</ul>
+<p>The publication provides the principal scientific foundation for OntoFNCT. FNCTO represents a revised and further developed version of this ontology, migrated to the PMD Core Ontology 3.x series and extended through updated definitions, classifications, alignments, and logical axioms.</p>
+<h3 id="digital-fnct-data-management">Digital FNCT data management</h3>
+<p>This publication addresses the modernization of FNCT data handling in polymer laboratories and the transition from conventional, file-based processing towards more efficient and interoperable data management:</p>
+<ul>
+<li><a href="https://doi.org/10.1016/j.commatsci.2025.114085">Schilling, M., Marschall, N., Niebergall, U. and Böhning, M. – Modernizing FNCT data handling in polymer labs: Towards efficient management (2025)</a></li>
+</ul>
+<p>This work is particularly relevant to the intended FNCTO workflow in which raw data, metadata, and evaluation results are transferred from FNCT testing systems into structured semantic representations.</p>
+<h2 id="experimental-foundations-fnct-pe-hd-and-environmental-stress-cracking">Experimental foundations: FNCT, PE-HD, and environmental stress cracking</h2>
+<p>The following publications provide experimental and materials-science foundations for the representation of FNCT experiments, high-density polyethylene, slow crack growth, and environmental stress cracking in FNCTO.</p>
+<h3 id="environmental-effects-of-biodiesel-and-diesel">Environmental effects of biodiesel and diesel</h3>
+<p>This publication investigates the effects of biodiesel and diesel on the environmental stress cracking behaviour of PE-HD. The work uses the FNCT together with fracture-surface analysis to examine the interaction between fluid sorption, material plasticization, crack propagation, and specimen failure:</p>
+<ul>
+<li><a href="https://doi.org/10.1002/pen.70239">Schilling, M., Marschall, N., Niebergall, U., Wachtendorf, V. and Böhning, M. – Unveiling effects of biodiesel and diesel on environmental stress cracking of PE-HD (2026)</a></li>
+</ul>
+<p>An earlier study compares the environmental stress cracking behaviour of PE-HD in biodiesel, conventional diesel, and standard surfactant solutions. It combines FNCT measurements with optical microscopy, laser scanning microscopy, and infrared spectroscopy:</p>
+<ul>
+<li><a href="https://doi.org/10.1016/j.polymertesting.2024.108547">Schilling, M., Marschall, N., Niebergall, U., Wachtendorf, V. and Böhning, M. – Characteristics of environmental stress cracking of PE-HD induced by biodiesel and diesel fuels (2024)</a></li>
+</ul>
+<p>These publications are relevant to the representation of test media, material–medium interactions, sorption, environmental conditions, fracture behaviour, and derived FNCT results.</p>
+<h3 id="craze-and-crack-development-in-pe-hd">Craze and crack development in PE-HD</h3>
+<p>This publication examines the relationship between craze formation, crack length, slow crack growth, and the transition to ductile deformation in PE-HD. The study uses FNCT experiments and several complementary imaging techniques:</p>
+<ul>
+<li><a href="https://doi.org/10.1002/pen.26698">Schilling, M., Marschall, N., Meinel, D., Niebergall, U. and Böhning, M. – Relation of craze to crack length during slow crack growth phenomena in high-density polyethylene (2024)</a></li>
+</ul>
+<p>The concepts investigated in this work are relevant to FNCTO classes and relations concerning crack initiation, crack propagation, craze formation, fracture surfaces, failure mechanisms, and experimental observations.</p>
+<h3 id="crack-propagation-and-fracture-behaviour">Crack propagation and fracture behaviour</h3>
+<p>This publication investigates crack propagation in PE-HD under environmental stress cracking conditions using several imaging techniques:</p>
+<ul>
+<li>Schilling, M., Niebergall, U., Alig, I., Oehler, H., Lellinger, D., Meinel, D. and Böhning, M. – Crack propagation in PE-HD induced by environmental stress cracking analysed by several imaging techniques. <em>Polymer Testing</em> 70, 544–555 (2018).</li>
+</ul>
+<p>This publication characterizes and differentiates brittle and ductile fracture behaviour during environmental stress cracking. It also demonstrates the use of continuously recorded elongation data in addition to conventional time-to-failure results:</p>
+<ul>
+<li><a href="https://doi.org/10.1016/j.polymertesting.2017.09.043">Schilling, M., Niebergall, U. and Böhning, M. – Full notch creep test (FNCT) of PE-HD: Characterization and differentiation of brittle and ductile fracture behavior during environmental stress cracking (ESC) (2017)</a></li>
+</ul>
+<h3 id="validation-and-verification-of-the-fnct">Validation and verification of the FNCT</h3>
+<p>This publication discusses the validation and verification of the Full-Notch Creep Test for characterizing the environmental stress cracking behaviour of PE-HD in different liquid media:</p>
+<ul>
+<li><a href="https://doi.org/10.1002/mawe.201700065">Schilling, M., Böhning, M., Oehler, H., Alig, I. and Niebergall, U. – Environmental stress cracking of polyethylene high density (PE-HD) induced by liquid media: Validation and verification of the full-notch creep test (FNCT) (2017)</a></li>
+</ul>
+<p>These experimental publications provide important domain knowledge for defining FNCT-specific concepts, including test specimens, notches, test media, applied stresses, temperatures, elongation measurements, failure times, crack propagation, and fracture behaviour.</p>
+<h2 id="ontological-foundations-and-semantic-modelling">Ontological foundations and semantic modelling</h2>
+<p>The following publications describe ontology engineering approaches and semantic modelling patterns relevant to the development of FNCTO.</p>
+<h3 id="pmd-core-ontology-30">PMD Core Ontology 3.0</h3>
+<p>This publication introduces PMDco 3.0, the mid-level ontology that provides the principal ontological foundation for the current FNCTO implementation:</p>
+<ul>
+<li><a href="https://doi.org/10.1002/adem.71106">Schilling, M., von Hartrott, P., Waitelonis, J., Hanke, T., Birkholz, H., Beygi Nasrabadi, H., Razghandi, K., Zaripova, K., Thonagel, F., Neuhaus, F., Glauer, M., Vogt, L., Sack, H., Mädler, L., Bayerlein, B. and Eberl, C. – Semantic Modeling in Materials Science and Engineering With Platform MaterialDigital Core Ontology 3.0 (2026)</a></li>
+</ul>
+<p>PMDco 3.0 provides reusable semantic patterns for materials, material objects, processes, qualities, roles, functions, measurements, set points, information objects, and spatial entities. FNCTO specializes these general concepts for Full-Notch Creep Test experiments.</p>
+<h3 id="tensile-test-ontology">Tensile Test Ontology</h3>
+<p>This publication presents the Tensile Test Ontology (TTO), an application ontology for the standard-compliant semantic representation of tensile testing. It provides a closely related example of ontology-based representation in mechanical materials testing:</p>
+<ul>
+<li><a href="https://doi.org/10.1002/adem.202400138">Schilling, M., Bayerlein, B., von Hartrott, P., Waitelonis, J., Birkholz, H., Portella, P. D. and Skrotzki, B. – FAIR and structured data: A domain ontology aligned with standard-compliant tensile testing (2024)</a></li>
+</ul>
+<p>The modelling of test specimens, testing processes, devices, test parameters, measurement data, and results in this work provides methodological guidance for FNCTO.</p>
+<h3 id="semantic-integration-of-laboratory-data">Semantic integration of laboratory data</h3>
+<p>This publication demonstrates how experimental mechanical testing data from electronic laboratory notebooks can be lifted into interoperable semantic representations:</p>
+<ul>
+<li>[Schilling, M., Bruns, S., Bayerlein, B., Kryeziu, J., Schaarschmidtnd additional metadata in a knowledge graph.</li>
+</ul>
+<h3 id="ontology-based-representation-of-experimental-workflows">Ontology-based representation of experimental workflows</h3>
+<p>This publication introduces the Wet Chemical Synthesis Ontology (WCSO) and demonstrates semantic modelling of wet-chemical synthesis processes in an automated laboratory environment:</p>
+<ul>
+<li><a href="https://doi.org/10.1039/D6DD00058D">Schilling, M., Bresch, H., Bayerlein, B. and Ruehle, B. – WeChemSynOntology: Semantic modeling of wet chemical syntheses in a self-driving lab for nano- and advanced materials (2026)</a></li>
+</ul>
+<p>Although the represented experimental domain differs from FNCT, the work provides related modelling approaches for experimental workflows, materials, devices, roles, parameters, process steps, and machine-actionable laboratory data.</p>
+<h2 id="ontology-resource">Ontology resource</h2>
+<p>The original OntoFNCT ontology is available as a published semantic resource:</p>
+<ul>
+<li><a href="https://doi.org/10.5281/zenodo.10972930">Schilling, M. – Full-Notch Creep Test Ontology (OntoFNCT)</a></li>
+</ul>
+<p>The current FNCTO repository builds upon this earlier resource but introduces a revised namespace, an updated PMDco 3.x foundation, additional ontology alignments, revised definitions, updated class placement, and extended logical axioms.</p>
+<h2 id="further-publications">Further publications</h2>
+<p>A broader list of publications, datasets, and scholarly contributions by Markus Schilling is available at:</p>
+<ul>
+<li><a href="https://markusschilling.github.io/publications/publications/">Markus Schilling – Publications</a></li>
+<li><a href="https://orcid.org/0000-0002-7094-5371">ORCID profile</a></li>
+</ul>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../contributing/" class="btn btn-neutral float-left" title="Contributing"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../references/" class="btn btn-neutral float-right" title="References">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../contributing/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../references/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

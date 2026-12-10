@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://MarkusSchilling.github.io/fncto/docs/intro/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Introduction - Full-Notch Creep Test Ontology (FNCTO)</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../assets/stylesheets/mkdocs_d2_plugin.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Introduction";
+        var mkdocs_page_input_path = "intro.md";
+        var mkdocs_page_url = "/fncto/docs/intro/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Full-Notch Creep Test Ontology (FNCTO)
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Welcome</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Introduction</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#why-fncto-exists">Why FNCTO exists</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#experimental-background">Experimental background</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#fncto-in-a-nutshell">FNCTO in a nutshell</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#from-testing-system-to-knowledge-graph">From testing system to knowledge graph</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#foundations-and-ontology-alignment">Foundations and ontology alignment</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#what-you-gain-by-using-fncto">What you gain by using FNCTO</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#1-integrated-representation-of-the-complete-fnct-experiment">1) Integrated representation of the complete FNCT experiment</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#2-traceability-from-results-to-source-data">2) Traceability from results to source data</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#3-consistent-mapping-of-heterogeneous-source-data">3) Consistent mapping of heterogeneous source data</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#4-fair-and-machine-readable-testing-data">4) FAIR and machine-readable testing data</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5-validation-of-experimental-context">5) Validation of experimental context</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#6-queryable-knowledge-graphs">6) Queryable knowledge graphs</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#7-reuse-in-analysis-and-data-driven-workflows">7) Reuse in analysis and data-driven workflows</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#relationship-to-ontofnct">Relationship to OntoFNCT</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#intended-users">Intended users</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#scope-and-limitations">Scope and limitations</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../versions/">Versions</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cite/">Cite</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../contributing/">Contributing</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../publications/">Publications</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../references/">References</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../acknowledgements/">Acknowledgements</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Full-Notch Creep Test Ontology (FNCTO)</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Introduction</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="background-to-the-full-notch-creep-test-ontology">Background to the Full-Notch Creep Test Ontology</h1>
+<h2 id="why-fncto-exists">Why FNCTO exists</h2>
+<p>The Full-Notch Creep Test generates experimental data that must be interpreted together with detailed information about the tested material, test specimen, specimen preparation, testing equipment, environmental conditions, loading conditions, measurement procedures, and data evaluation.</p>
+<p>In practice, these data are often distributed across several sources. Raw measurement data may be exported directly from the testing system, while specimen information, material designations, notch dimensions, test conditions, equipment metadata, and evaluation results may be stored separately in spreadsheets, laboratory records, databases, or manually created reports. The individual sources may use different structures, identifiers, naming conventions, units, and levels of metadata completeness.</p>
+<p>This fragmentation makes it difficult to reconstruct the complete context of an experiment, compare results across test series, trace derived values back to their source data, and reuse FNCT data in automated analysis workflows. A numerical value such as a failure time or applied stress is only reliably interpretable when it remains connected to the corresponding specimen, material, test conditions, measurement process, evaluation method, and provenance information.</p>
+<p>Materials testing therefore requires more than the storage of measurement values. Experimental data must be represented together with the entities and processes that produced them. They should also be described using consistent terminology and machine-readable relations so that both humans and software can interpret their meaning.</p>
+<p>The <strong>Full-Notch Creep Test Ontology (FNCTO)</strong> provides this semantic layer. It enables FNCT data from heterogeneous sources to be mapped to shared concepts and transformed into structured, interoperable, and queryable representations.</p>
+<h2 id="experimental-background">Experimental background</h2>
+<p>The <strong>Full-Notch Creep Test (FNCT)</strong> is a mechanical testing method used to investigate the resistance of polymer materials to the mechanisms slow crack growth (SCG) and environmental stress cracking (ESC) that occur under sustained tensile loading. It is particularly relevant to the characterization and comparison of polyethylene materials, although the underlying experimental concepts may also be applicable to other polymer systems.</p>
+<p>In an FNCT experiment, a notched test specimen is subjected to a constant tensile load or a defined tensile stress. The test is commonly conducted at an elevated temperature and in a defined surrounding medium, frequently including a surface-active agent. The notch introduces a controlled stress concentration and promotes crack initiation at a defined region of the specimen.</p>
+<p>The specimen remains under load until a specified termination condition is reached, typically specimen failure. The resulting failure time is an important test result, but it does not provide sufficient information when considered in isolation. Its interpretation depends on experimental parameters such as:</p>
+<ul>
+<li>the polymer material and its material history,</li>
+<li>the geometry and dimensions of the test specimen,</li>
+<li>the specimen production and preparation procedures,</li>
+<li>the number, position, depth, and geometry of the notches,</li>
+<li>the applied force and resulting stress,</li>
+<li>the testing temperature,</li>
+<li>the composition and concentration of the surrounding medium,</li>
+<li>the testing equipment and its configuration,</li>
+<li>the temporal course of the measurement,</li>
+<li>the observed failure behaviour,</li>
+<li>and the procedures used to calculate and evaluate the results.</li>
+</ul>
+<p>Despite being frequently used for a rather quick comparing evaluation of polymer materials, FNCT data therefore describe more than a single material property. They represent the outcome of an experimental workflow comprising specimen production, specimen preparation, notching, conditioning, loading, measurement, failure observation, and data evaluation.</p>
+<p>A semantic representation of FNCT experiments must preserve these relationships. It must connect a result to the tested specimen, the specimen to its material, the specimen preparation to the relevant processes and equipment, and the measurement data to the test process and the conditions under which they were generated.</p>
+<h2 id="fncto-in-a-nutshell">FNCTO in a nutshell</h2>
+<p>The <strong>Full-Notch Creep Test Ontology (FNCTO)</strong> is a use-case-driven application ontology for representing FNCT experiments and their resulting materials testing data.</p>
+<p>FNCTO provides domain-specific concepts and relations for describing:</p>
+<ul>
+<li>polymer materials and material-related information,</li>
+<li>test specimens and their geometries,</li>
+<li>specimen production and preparation,</li>
+<li>notch preparation and notch characteristics,</li>
+<li>FNCT testing devices and associated components,</li>
+<li>applied loads, stresses, temperatures, and environmental conditions,</li>
+<li>testing and measurement processes,</li>
+<li>raw measurement data and time-dependent data series,</li>
+<li>specimen deformation and failure,</li>
+<li>evaluation procedures,</li>
+<li>calculated and derived quantities,</li>
+<li>test results,</li>
+<li>and provenance information.</li>
+</ul>
+<p>The ontology is intended to provide a semantic connection between the physical experiment and its digital representation. It supports the transformation of instrument data, metadata, laboratory information, and evaluation results into an integrated knowledge graph.</p>
+<p>FNCTO does not replace the original measurement files or evaluation software. Instead, it provides the concepts and relations required to describe their contents, identify their experimental context, and connect information originating from different source systems. Thus, it can be used agnostic to arbitrary analysis and data handling procedures.</p>
+<h2 id="from-testing-system-to-knowledge-graph">From testing system to knowledge graph</h2>
+<p>A central motivation for FNCTO is the script-based transformation of FNCT data into a semantic format.</p>
+<p>An FNCT testing system may produce raw data such as timestamps, forces, displacements, temperatures, or status information. Additional scripts or evaluation software may calculate specimen stresses, failure times, deformation-related quantities, or statistical summaries. Other information, including material designations, specimen identifiers, notch dimensions, medium composition, or equipment metadata, may originate from separate laboratory records or databases.</p>
+<p>Without a shared semantic model, these data remain dependent on the structure and terminology of their original files. FNCTO makes it possible to map the source fields to ontology terms and explicitly represent the relationships between the resulting entities.</p>
+<p>A typical transformation workflow includes:</p>
+<ol>
+<li>reading raw measurement data and metadata from the FNCT testing system;</li>
+<li>reading complementary specimen, material, equipment, and evaluation information;</li>
+<li>identifying the entities, processes, qualities, roles, and information objects represented in the source data;</li>
+<li>mapping source fields and values to terms from FNCTO and its imported ontologies;</li>
+<li>creating persistent identifiers for experiments, specimens, devices, datasets, and other relevant entities;</li>
+<li>linking numerical values to their quantities, units, measurement processes, and experimental context;</li>
+<li>connecting calculated results to the source data and evaluation processes from which they were derived;</li>
+<li>validating the generated semantic representation;</li>
+<li>and storing the resulting data in a knowledge graph.</li>
+</ol>
+<p>The knowledge graph can then be queried without relying solely on the original arrangement of columns, worksheets, file names, or proprietary export formats.</p>
+<p>For example, a query could retrieve all FNCT experiments that:</p>
+<ul>
+<li>investigated a particular polymer material,</li>
+<li>used specimens prepared with a specified notch depth,</li>
+<li>were performed at a selected temperature,</li>
+<li>used a particular surrounding medium,</li>
+<li>applied a stress within a defined range,</li>
+<li>were conducted using a specific testing device,</li>
+<li>or resulted in a failure time above or below a selected threshold.</li>
+</ul>
+<p>The ontology therefore supports both the preservation of experimental context and the reproducible reuse of FNCT data.</p>
+<h2 id="foundations-and-ontology-alignment">Foundations and ontology alignment</h2>
+<p>FNCTO is built upon the <strong>PMD Core Ontology (PMDco)</strong>, a mid-level ontology for materials science and engineering. FNCTO is aligned with the PMDco 3.x series and specializes relevant PMDco concepts for the representation of Full-Notch Creep Test experiments.</p>
+<p>This foundation provides a common semantic backbone for representing:</p>
+<ul>
+<li>material entities,</li>
+<li>processes,</li>
+<li>roles,</li>
+<li>qualities and quantities,</li>
+<li>measurements,</li>
+<li>values and units,</li>
+<li>devices and equipment,</li>
+<li>information content entities,</li>
+<li>and relations between experimental inputs, outputs, participants, and results.</li>
+</ul>
+<p>FNCTO does not redefine these general concepts when suitable terms are already available from PMDco or another imported ontology. Instead, it introduces FNCT-specific classes where the domain requires a more specialized representation.</p>
+<p>Relevant concepts are also reused from the <strong>PMD logistics module</strong> and the <strong>NFDI Core Ontology</strong>. Together, these ontological resources support the connection of FNCT-specific descriptions with broader representations of materials science, laboratory infrastructures, research data, organizations, and provenance.</p>
+<p>Through PMDco and its upper-level foundation, FNCTO follows modelling principles derived from the <strong>Basic Formal Ontology (BFO)</strong>. This helps distinguish between, for example:</p>
+<ul>
+<li>a physical test specimen and information about that specimen,</li>
+<li>a testing process and the device participating in that process,</li>
+<li>a material property and the value describing that property,</li>
+<li>a measurement process and the measurement result it generates,</li>
+<li>and an entity and the role it bears within a specific experimental context.</li>
+</ul>
+<p>These distinctions are important for creating knowledge graphs that are logically consistent and suitable for automated reasoning.</p>
+<h2 id="what-you-gain-by-using-fncto">What you gain by using FNCTO</h2>
+<blockquote>
+<h3 id="1-integrated-representation-of-the-complete-fnct-experiment">1) Integrated representation of the complete FNCT experiment</h3>
+<p>FNCTO connects materials, specimens, preparation processes, testing devices, test conditions, measurements, evaluation procedures, and results within a single semantic representation. This reduces the fragmentation that arises when experimental information is distributed across instrument exports, spreadsheets, databases, and laboratory records.</p>
+<h3 id="2-traceability-from-results-to-source-data">2) Traceability from results to source data</h3>
+<p>Calculated and evaluated results can be linked to the raw data, specimens, experimental processes, and evaluation procedures from which they were derived. This makes the origin of a result easier to inspect and supports reproducibility and auditing.</p>
+<h3 id="3-consistent-mapping-of-heterogeneous-source-data">3) Consistent mapping of heterogeneous source data</h3>
+<p>Data fields from different FNCT systems, evaluation scripts, and laboratory data structures can be mapped to shared ontology terms. Source-specific labels can therefore be translated into a common semantic representation without requiring every source system to use the same schema.</p>
+<h3 id="4-fair-and-machine-readable-testing-data">4) FAIR and machine-readable testing data</h3>
+<p>FNCTO supports the description of identifiers, units, provenance, experimental conditions, and relations between data and physical entities. This improves the findability, accessibility, interoperability, and reusability of FNCT data.</p>
+<h3 id="5-validation-of-experimental-context">5) Validation of experimental context</h3>
+<p>Semantic data can be checked for missing or inconsistent information. Validation rules may identify, for example, a measurement value without a unit, a test result without an associated specimen, or an experiment without a documented temperature or applied load.</p>
+<h3 id="6-queryable-knowledge-graphs">6) Queryable knowledge graphs</h3>
+<p>FNCT data represented using FNCTO can be queried across files, experiments, materials, and test series. Users can compare results under selected conditions, find experiments involving particular materials or devices, and inspect the provenance of individual data points.</p>
+<h3 id="7-reuse-in-analysis-and-data-driven-workflows">7) Reuse in analysis and data-driven workflows</h3>
+<p>Harmonized semantic data can provide a structured basis for statistical analysis, materials comparison, modelling, simulation, and machine-learning workflows. The ontology does not by itself determine whether a dataset is suitable for these purposes, but it helps make the relevant experimental context and data provenance explicitly available.</p>
+</blockquote>
+<h2 id="relationship-to-ontofnct">Relationship to OntoFNCT</h2>
+<p>FNCTO is a revised and further developed version of the previously created <a href="https://github.com/MarkusSchilling/ontoFNCT"><strong>OntoFNCT</strong> ontology</a>.</p>
+<p>The original OntoFNCT demonstrated how an application ontology can support FAIR data practices in the context of polymer mechanical testing and the Full-Notch Creep Test. Its implementation and use are described in the publication:</p>
+<blockquote>
+<p><strong>FAIR data in mechanical testing of polymers: Implementation of the full-notch creep test ontology (OntoFNCT).</strong><br />
+<em>Results in Engineering</em>, 2026.<br />
+DOI: <a href="https://doi.org/10.1016/j.rineng.2026.110549">10.1016/j.rineng.2026.110549</a></p>
+</blockquote>
+<h2 id="intended-users">Intended users</h2>
+<p>FNCTO is intended for:</p>
+<ul>
+<li>researchers conducting or evaluating FNCT experiments,</li>
+<li>laboratory personnel managing polymer testing data,</li>
+<li>ontology engineers developing materials science application ontologies,</li>
+<li>research software engineers implementing data transformation pipelines,</li>
+<li>data stewards preparing materials testing data according to FAIR principles,</li>
+<li>and developers integrating experimental data into knowledge graphs or other semantic infrastructures.</li>
+</ul>
+<p>Users do not necessarily need to interact directly with OWL files. FNCTO can also be used indirectly through mapping configurations, transformation scripts, validation tools, database interfaces, or software applications that implement its semantic model.</p>
+<h2 id="scope-and-limitations">Scope and limitations</h2>
+<p>FNCTO focuses on the description of Full-Notch Creep Test experiments and the data generated during their preparation, execution, monitoring, and evaluation.</p>
+<p>The ontology provides a semantic model for experimental data, but it does not prescribe:</p>
+<ul>
+<li>a particular FNCT testing device,</li>
+<li>a specific raw-data file format,</li>
+<li>a single evaluation script or software package,</li>
+<li>a laboratory information management system,</li>
+<li>or one mandatory knowledge graph implementation.</li>
+</ul>
+<p>FNCTO is also not intended to reproduce all general concepts from polymer science, mechanics, metrology, research data management, or laboratory infrastructure. Such concepts should be reused from established ontologies whenever appropriate.</p>
+<p>The scope of FNCTO may be extended as additional test configurations, data sources, evaluation procedures, and application scenarios are incorporated.</p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href=".." class="btn btn-neutral float-left" title="Welcome"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../versions/" class="btn btn-neutral float-right" title="Versions">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href=".." style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../versions/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

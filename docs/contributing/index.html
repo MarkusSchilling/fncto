@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://MarkusSchilling.github.io/fncto/docs/contributing/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Contributing - Full-Notch Creep Test Ontology (FNCTO)</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../assets/stylesheets/mkdocs_d2_plugin.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Contributing";
+        var mkdocs_page_input_path = "contributing.md";
+        var mkdocs_page_url = "/fncto/docs/contributing/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Full-Notch Creep Test Ontology (FNCTO)
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Welcome</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../intro/">Introduction</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../versions/">Versions</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cite/">Cite</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Contributing</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#table-of-contents">Table Of Contents</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#guidelines-for-contributions-and-requests">Guidelines for Contributions and Requests</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#reporting-problems-with-the-ontology">Reporting problems with the ontology</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#requesting-new-terms">Requesting new terms</a>
+        <ul>
+    <li class="toctree-l4"><a class="reference internal" href="#who-can-request-a-term">Who can request a term?</a>
+    </li>
+    <li class="toctree-l4"><a class="reference internal" href="#how-to-write-a-new-term-request">How to write a new term request</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#how-to-add-a-new-term">How to add a new term</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#best-practices">Best Practices</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#how-to-write-great-issues">How to write great issues?</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#how-to-create-a-great-pullmerge-request">How to create a great pull/merge request?</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../publications/">Publications</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../references/">References</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../acknowledgements/">Acknowledgements</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Full-Notch Creep Test Ontology (FNCTO)</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Contributing</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="contributing-to-full-notch-creep-test-ontology">Contributing to Full-Notch Creep Test Ontology</h1>
+<p>:+1: First of all: Thank you for taking the time to contribute!</p>
+<p>The following is a set of guidelines for contributing to FNCTO. 
+These guidelines are not strict rules. Use your best judgment, and feel free to propose 
+changes to this document in a pull request.</p>
+<h2 id="table-of-contents">Table Of Contents</h2>
+<ul>
+<li><a href="#contributions">Guidelines for Contributions and Requests</a><ul>
+<li><a href="#reporting-bugs">Reporting problems with the ontology</a></li>
+<li><a href="#requesting-terms">Requesting new terms</a></li>
+<li><a href="#adding-terms">Adding new terms by yourself</a></li>
+</ul>
+</li>
+<li><a href="#best-practices">Best practices</a><ul>
+<li><a href="#great-issues">How to write a great issue?</a></li>
+<li><a href="#great-pulls">How to create a great pull/merge request?</a></li>
+</ul>
+</li>
+</ul>
+<p><a id="contributions"></a></p>
+<h2 id="guidelines-for-contributions-and-requests">Guidelines for Contributions and Requests</h2>
+<p><a id="reporting-bugs"></a></p>
+<h3 id="reporting-problems-with-the-ontology">Reporting problems with the ontology</h3>
+<p>Please use our <a href="https://github.com/MarkusSchilling/fncto/issues/">Issue Tracker</a> for reporting problems with the ontology. 
+To learn how to write a good issue <a href="#great-issues">see here</a>.</p>
+<p><a id="requesting-terms"></a></p>
+<h3 id="requesting-new-terms">Requesting new terms</h3>
+<p>Before you write a new request, please consider the following: </p>
+<ul>
+<li><strong>Does the term already exist?</strong> Before submitting suggestions for new ontology terms, check whether the term exist, 
+either as a primary term or a synonym term. You can search for your term using <a href="http://www.ebi.ac.uk/ols/ontologies/fncto">OLS</a>.</li>
+<li><strong>Can you provide a definition for the term?</strong> It should be very clear what the term means, and you should be
+able to provide a concise definition, ideally with a scientific reference.</li>
+<li><strong>Is the ontology in scope for the term?</strong> Sometimes, it is hard to tell whether a term "belongs" in
+and ontology. A rule of thumb is "if a similar term already exists, the new term is probably in scope."
+It can be very helpful to mention a very similar concept as part of the term request!</li>
+</ul>
+<h4 id="who-can-request-a-term">Who can request a term?</h4>
+<p>Anyone can request new terms. However, there is not guarantee that your term will be added automatically. Since this is a 
+community resource, it is often necessary to do at least some of the work of adding the term yourself, see below.</p>
+<h4 id="how-to-write-a-new-term-request">How to write a new term request</h4>
+<p>Request a new term <em>via</em> the GitHub <a href="https://github.com/MarkusSchilling/fncto/issues/">Issue Tracker</a>.</p>
+<p>It is important to remember that it takes a lot of time for curators to process issues submitted to the tracker.
+To make this work easier, please always use issue templates if they are available (https://github.com/MarkusSchilling/fncto/issues/new/choose).</p>
+<p>For how to write a good term request, please read the <a href="#great-issues">best practices carefully</a>.</p>
+<p><a id="adding-terms"></a></p>
+<h3 id="how-to-add-a-new-term">How to add a new term</h3>
+<p>If you have never editted this ontology before, first follow a <a href="https://oboacademy.github.io/obook/lesson/contributing-to-obo-ontologies">general tutorial</a></p>
+<p><strong>Process</strong>:</p>
+<ol>
+<li>Clone the repository (In case you are not an offical team member, create a fork first)</li>
+<li>Create new branch in git, for example <code>git checkout -b issue123</code></li>
+<li>Open src/ontology/fncto-edit.owl in your favourite editor, i.e. <a href="https://protege.stanford.edu/">Protege</a>. <strong>Careful:</strong> double check you are editing the correct file. There are many ontology files in this repository, but only one <em>editors file</em>!</li>
+<li>Perform your edit and save your changes</li>
+<li>Commit changes to branch</li>
+<li>Push changes upstream</li>
+<li>Create pull request</li>
+</ol>
+<h2 id="best-practices">Best Practices</h2>
+<p><a id="great-issues"></a></p>
+<h3 id="how-to-write-great-issues">How to write great issues?</h3>
+<p>Please refer to the <a href="https://oboacademy.github.io/obook/howto/term-request/">OBO Academy term request guide</a>.</p>
+<p><a id="great-pulls"></a></p>
+<h3 id="how-to-create-a-great-pullmerge-request">How to create a great pull/merge request?</h3>
+<p>Please refer to the <a href="https://oboacademy.github.io/obook/howto/github-create-pull-request/">OBO Academy best practices</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../cite/" class="btn btn-neutral float-left" title="Cite"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../publications/" class="btn btn-neutral float-right" title="Publications">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../cite/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../publications/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
